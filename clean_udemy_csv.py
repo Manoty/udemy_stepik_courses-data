@@ -1,17 +1,19 @@
 import pandas as pd
 
-# Load CSV with a flexible encoding to avoid Unicode errors
+# Load the original CSV with a flexible encoding to avoid Unicode errors
 df = pd.read_csv("seeds/udemy_courses_data.csv", encoding='latin1')
 
-# Ensure columns are strings for cleaning
-df['rating'] = df['rating'].astype(str).str.replace(',', '.')
-df['students'] = df['students'].astype(str).str.replace(r'[^0-9]', '', regex=True)
-df['price'] = df['price'].astype(str).str.replace(r'[^0-9.]', '', regex=True)
+# Ensure the first column is named correctly
+df.rename(columns=lambda x: x.strip(), inplace=True)
 
-# Convert cleaned columns to correct types
-df['rating'] = df['rating'].astype(float)
-df['students'] = df['students'].astype(int)
-df['price'] = df['price'].astype(float)
+# Fix rating: replace comma with dot and convert to float
+df['rating'] = df['rating'].astype(str).str.replace(',', '.').astype(float)
 
-# Save cleaned CSV as UTF-8
-df.to_csv("seeds/udemy_courses_data_clean.csv", index=False, encoding='utf-8')
+# Clean students column: remove non-numeric characters and convert to int
+df['students'] = df['students'].astype(str).str.replace(r'[^0-9]', '', regex=True).astype(int)
+
+# Clean price column: remove non-numeric characters and convert to float
+df['price'] = df['price'].astype(str).str.replace(r'[^0-9.]', '', regex=True).astype(float)
+
+# Save
+df.to_csv("seeds/cleaned_udemy_courses_data.csv", index=False)

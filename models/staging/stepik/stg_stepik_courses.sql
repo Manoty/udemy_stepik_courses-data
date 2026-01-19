@@ -1,18 +1,20 @@
-with raw as (
-    select *
+with source as (
+
+    select
+        cast(index as integer)            as course_index,
+        title,
+        description,
+        lower(difficulty)                 as difficulty,
+        cast(certificate_available as boolean) as certificate_available,
+        cast(students_count as bigint)    as students_count,
+        cast(price as double)             as price,
+        cast(rating as double)             as rating,
+        cast(reviews_count as bigint)     as reviews_count,
+        lower(source)                     as source,
+        course
     from {{ ref('stepik_courses_data') }}
+
 )
 
-select
-    cast(index as int) as index,
-    title,
-    description,
-    difficulty,
-    certificate_available,
-    cast(students_count as int) as students_count,
-    cast(price as float) as price,
-    cast(rating as float) as rating,
-    cast(reviews_count as int) as reviews_count,
-    source,
-    course
-from raw
+select *
+from source

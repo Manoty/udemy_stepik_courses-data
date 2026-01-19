@@ -1,18 +1,22 @@
-with raw as (
-    select *
+-- models/staging/udemy/stg_udemy_courses.sql
+
+with source as (
+
+    select
+        ï»¿index as course_slug,                -- keep as text
+        title,
+        description,
+        difficulty,
+        certificate_available,
+        students,
+        price,
+        rating,
+        reviews_count,
+        source,
+        course
     from {{ ref('udemy_courses_data') }}
+
 )
 
-select
-    cast(index as int) as index,
-    title,
-    description,
-    difficulty,
-    certificate_available,
-    cast(regexp_replace(students, '[^0-9]', '') as int) as students,
-    cast(regexp_replace(price, '[^0-9.]', '') as float) as price,
-    cast(replace(rating, ',', '.') as float) as rating,
-    cast(reviews_count as int) as reviews_count,
-    source,
-    course
-from raw
+select *
+from source
