@@ -1,0 +1,13 @@
+
+    
+    
+    
+    create table "udemy_stepik"."main"."udemy_courses_data" ("ï»¿index" text,"title" text,"description" text,"difficulty" text,"certificate_available" boolean,"students" integer,"price" integer,"rating" float8,"reviews_count" integer,"source" text,"course" text)
+  ;
+    -- dbt seed --
+    
+          COPY "udemy_stepik"."main"."udemy_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  

@@ -1,0 +1,11 @@
+
+    
+    
+    truncate table "udemy_stepik"."main"."stepik_courses_data";
+    -- dbt seed --
+    
+          COPY "udemy_stepik"."main"."stepik_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\stepik_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  

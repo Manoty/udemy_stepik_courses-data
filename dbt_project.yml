@@ -1,0 +1,42 @@
+name: 'udemy_stepik_courses'
+version: '1.0'
+config-version: 2
+
+profile: 'udemy_stepik_courses_profile'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_modules"
+
+# Correct seeds configuration
+seeds:
+  udemy_courses_data:
+    column_types:
+      index: BIGINT
+      title: TEXT
+      description: TEXT
+      difficulty: TEXT
+      certificate_available: TEXT
+      students: TEXT
+      price: TEXT
+      rating: TEXT
+      reviews_count: BIGINT
+      source: TEXT
+      course: TEXT
+  stepik_courses_data:
+    column_types:
+      index: BIGINT
+      title: TEXT
+      description: TEXT
+      difficulty: TEXT
+      certificate_available: TEXT
+      students_count: BIGINT
+      price: FLOAT
+      rating: FLOAT
+      reviews_count: BIGINT
+      source: TEXT
+      course: TEXT

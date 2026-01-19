@@ -1,0 +1,2048 @@
+[0m15:00:37.724334 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000010F0FD692B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000010F10834B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000010F10EBFD90>]}
+
+
+============================== 15:00:37.735992 | 74dc22eb-0135-4094-ad50-2aa6ef75c16c ==============================
+[0m15:00:37.735992 [info ] [MainThread]: Running with dbt=1.11.2
+[0m15:00:37.740880 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m15:00:37.817133 [info ] [MainThread]: dbt version: 1.11.2
+[0m15:00:37.818325 [info ] [MainThread]: python version: 3.13.4
+[0m15:00:37.821653 [info ] [MainThread]: python path: C:\kev\udemy_courses\courses\venv\Scripts\python.exe
+[0m15:00:37.823075 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m15:00:38.144630 [info ] [MainThread]: Using profiles dir at C:\Users\Evans Moseti\.dbt
+[0m15:00:38.145888 [info ] [MainThread]: Using profiles.yml file at C:\Users\Evans Moseti\.dbt\profiles.yml
+[0m15:00:38.146961 [info ] [MainThread]: Using dbt_project.yml file at C:\kev\udemy_courses\courses\dbt_project.yml
+[0m15:00:38.157005 [info ] [MainThread]: adapter type: duckdb
+[0m15:00:38.159507 [info ] [MainThread]: adapter version: 1.10.0
+[0m15:00:38.181020 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `source-paths` config has been renamed to `model-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m15:00:38.183026 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '74dc22eb-0135-4094-ad50-2aa6ef75c16c', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000010F1112C640>]}
+[0m15:00:38.184305 [info ] [MainThread]: Configuration:
+[0m15:00:38.185749 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:00:38.192984 [info ] [MainThread]:   dbt_project.yml file [[31mERROR invalid[0m]
+[0m15:00:38.194987 [info ] [MainThread]: Required dependencies:
+[0m15:00:38.196732 [debug] [MainThread]: Executing "git --help"
+[0m15:00:38.346231 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:00:38.347593 [debug] [MainThread]: STDERR: "b''"
+[0m15:00:38.348559 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:00:38.349854 [info ] [MainThread]: Connection:
+[0m15:00:38.351058 [info ] [MainThread]:   database: udemy_stepik
+[0m15:00:38.351999 [info ] [MainThread]:   schema: main
+[0m15:00:38.352846 [info ] [MainThread]:   path: ./duckdb/udemy_stepik.duckdb
+[0m15:00:38.353707 [info ] [MainThread]:   config_options: None
+[0m15:00:38.356126 [info ] [MainThread]:   extensions: []
+[0m15:00:38.360294 [info ] [MainThread]:   settings: {}
+[0m15:00:38.363007 [info ] [MainThread]:   external_root: .
+[0m15:00:38.365027 [info ] [MainThread]:   use_credential_provider: None
+[0m15:00:38.366301 [info ] [MainThread]:   attach: None
+[0m15:00:38.367207 [info ] [MainThread]:   filesystems: None
+[0m15:00:38.368618 [info ] [MainThread]:   remote: None
+[0m15:00:38.369695 [info ] [MainThread]:   plugins: None
+[0m15:00:38.370547 [info ] [MainThread]:   disable_transactions: False
+[0m15:00:38.373042 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m15:00:39.061234 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m15:00:44.107370 [debug] [MainThread]: Using duckdb connection "debug"
+[0m15:00:44.108800 [debug] [MainThread]: On debug: select 1 as id
+[0m15:00:44.112503 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:00:44.149066 [debug] [MainThread]: DuckDB adapter: Error running SQL: select 1 as id
+[0m15:00:44.150180 [debug] [MainThread]: DuckDB adapter: Rolling back transaction.
+[0m15:00:44.151483 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m15:00:44.152834 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m15:00:44.154162 [info ] [MainThread]: Project loading failed for the following reason:
+Runtime Error
+  data-paths and seed-paths cannot both be defined. The `data-paths` config has been deprecated in favor of `seed-paths`. Please update your `dbt_project.yml` configuration to reflect this change.
+
+Error encountered in C:\kev\udemy_courses\courses\dbt_project.yml
+
+
+[0m15:00:44.156842 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Runtime Error
+  IO Error: Cannot open file "c:\kev\udemy_courses\courses\.\duckdb\udemy_stepik.duckdb": The system cannot find the path specified.
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m15:00:44.167512 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- ConfigSourcePathDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m15:00:44.177351 [debug] [MainThread]: Command `dbt debug` failed at 15:00:44.176919 after 6.83 seconds
+[0m15:00:44.178289 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m15:00:44.179237 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000010F12520270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000010F12520380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000010F1250C250>]}
+[0m15:00:44.180142 [debug] [MainThread]: Flushing usage events
+[0m15:00:45.849179 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:05:17.032754 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021F8A7D92B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021F8B2A0B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021F8B92FD90>]}
+
+
+============================== 15:05:17.040604 | 95fd1b69-d220-4aef-85bc-164df004b3f5 ==============================
+[0m15:05:17.040604 [info ] [MainThread]: Running with dbt=1.11.2
+[0m15:05:17.042223 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt seed', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m15:05:17.334113 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `source-paths` config has been renamed to `model-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m15:05:17.335652 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '95fd1b69-d220-4aef-85bc-164df004b3f5', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021F8CA4B100>]}
+[0m15:05:17.336699 [error] [MainThread]: Encountered an error:
+Runtime Error
+  data-paths and seed-paths cannot both be defined. The `data-paths` config has been deprecated in favor of `seed-paths`. Please update your `dbt_project.yml` configuration to reflect this change.
+
+Error encountered in C:\kev\udemy_courses\courses\dbt_project.yml
+[0m15:05:17.338186 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- ConfigSourcePathDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m15:05:17.340899 [debug] [MainThread]: Command `dbt seed` failed at 15:05:17.340691 after 0.53 seconds
+[0m15:05:17.341520 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021F8CB697B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021F8CB698C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021F8C9E5150>]}
+[0m15:05:17.342165 [debug] [MainThread]: Flushing usage events
+[0m15:05:19.096876 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:09:11.691484 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE5F8B92B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE60380B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE60A0FD90>]}
+
+
+============================== 15:09:11.704455 | 4bc9996a-e23e-4ecc-a66d-daf8507a81b6 ==============================
+[0m15:09:11.704455 [info ] [MainThread]: Running with dbt=1.11.2
+[0m15:09:11.705898 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'invocation_command': 'dbt seed', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m15:09:12.486883 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4bc9996a-e23e-4ecc-a66d-daf8507a81b6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE5FD45810>]}
+[0m15:09:12.615063 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '4bc9996a-e23e-4ecc-a66d-daf8507a81b6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE61C79260>]}
+[0m15:09:12.621919 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m15:09:13.126725 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m15:09:13.129148 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m15:09:13.130500 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '4bc9996a-e23e-4ecc-a66d-daf8507a81b6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE61AC4850>]}
+[0m15:09:18.114024 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on
+'stg_stepik_courses' in package 'udemy_stepik_courses'
+(models\staging\staging.yml). Arguments to generic tests should be nested under
+the `arguments` property.
+[0m15:09:18.116762 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '4bc9996a-e23e-4ecc-a66d-daf8507a81b6', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE61E5A210>]}
+[0m15:09:18.189480 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.udemy_stepik_courses.stg_stepik_courses' (models\staging\stepik\stg_stepik_courses.sql) depends on a node named 'stepik_courses_data' which was not found
+[0m15:09:18.191262 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m15:09:18.197879 [debug] [MainThread]: Command `dbt seed` failed at 15:09:18.197336 after 6.78 seconds
+[0m15:09:18.199140 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE608C7E70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE62387CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002BE61F987A0>]}
+[0m15:09:18.200513 [debug] [MainThread]: Flushing usage events
+[0m15:09:20.141544 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:11:23.020659 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002669551D2B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026695FE0B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002669666FD90>]}
+
+
+============================== 15:11:23.028687 | 0784abf8-37e3-40d0-b96d-fd8e695e2847 ==============================
+[0m15:11:23.028687 [info ] [MainThread]: Running with dbt=1.11.2
+[0m15:11:23.030253 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt seed', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m15:11:23.505607 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '0784abf8-37e3-40d0-b96d-fd8e695e2847', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000266959C5810>]}
+[0m15:11:23.636207 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '0784abf8-37e3-40d0-b96d-fd8e695e2847', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000266978F9260>]}
+[0m15:11:23.642352 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m15:11:24.071969 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m15:11:24.073757 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m15:11:24.074886 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '0784abf8-37e3-40d0-b96d-fd8e695e2847', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026696754850>]}
+[0m15:11:27.207656 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on
+'stg_stepik_courses' in package 'udemy_stepik_courses'
+(models\staging\staging.yml). Arguments to generic tests should be nested under
+the `arguments` property.
+[0m15:11:27.209765 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '0784abf8-37e3-40d0-b96d-fd8e695e2847', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026697ADE210>]}
+[0m15:11:27.473047 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '0784abf8-37e3-40d0-b96d-fd8e695e2847', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026697D37850>]}
+[0m15:11:27.664601 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\udemy_courses\courses\target\manifest.json
+[0m15:11:27.671223 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\udemy_courses\courses\target\semantic_manifest.json
+[0m15:11:27.738842 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '0784abf8-37e3-40d0-b96d-fd8e695e2847', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026697C1BC70>]}
+[0m15:11:27.739659 [info ] [MainThread]: Found 2 models, 2 seeds, 8 data tests, 472 macros
+[0m15:11:27.740744 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0784abf8-37e3-40d0-b96d-fd8e695e2847', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026697DDED50>]}
+[0m15:11:27.745047 [info ] [MainThread]: 
+[0m15:11:27.746086 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:11:27.747308 [info ] [MainThread]: 
+[0m15:11:27.748565 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m15:11:27.761238 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_udemy_stepik'
+[0m15:11:27.921457 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik"
+[0m15:11:27.922127 [debug] [ThreadPool]: On list_udemy_stepik: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"udemy_stepik"'
+    
+  
+  
+[0m15:11:27.922707 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:11:27.956311 [debug] [ThreadPool]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"udemy_stepik"'
+    
+  
+  
+[0m15:11:27.957076 [debug] [ThreadPool]: DuckDB adapter: Rolling back transaction.
+[0m15:11:27.958623 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:11:27.959268 [debug] [MainThread]: Connection 'list_udemy_stepik' was properly closed.
+[0m15:11:27.961042 [info ] [MainThread]: 
+[0m15:11:27.961989 [info ] [MainThread]: Finished running  in 0 hours 0 minutes and 0.21 seconds (0.21s).
+[0m15:11:27.963619 [error] [MainThread]: Encountered an error:
+Runtime Error
+  IO Error: Cannot open file "c:\kev\udemy_courses\courses\.\duckdb\udemy_stepik.duckdb": The system cannot find the path specified.
+  
+[0m15:11:27.967770 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m15:11:27.972863 [debug] [MainThread]: Command `dbt seed` failed at 15:11:27.972123 after 5.16 seconds
+[0m15:11:27.973965 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026698019910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000266928204B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026698332850>]}
+[0m15:11:27.974905 [debug] [MainThread]: Flushing usage events
+[0m15:11:29.544513 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:21:11.109492 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019059FF92B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001905AAC0B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001905B14FD90>]}
+
+
+============================== 15:21:11.119927 | 316eb5ef-c267-42dd-8c98-558abb4d47d0 ==============================
+[0m15:21:11.119927 [info ] [MainThread]: Running with dbt=1.11.2
+[0m15:21:11.121354 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m15:21:11.173312 [info ] [MainThread]: dbt version: 1.11.2
+[0m15:21:11.174419 [info ] [MainThread]: python version: 3.13.4
+[0m15:21:11.175494 [info ] [MainThread]: python path: C:\kev\udemy_courses\courses\venv\Scripts\python.exe
+[0m15:21:11.176546 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m15:21:11.599572 [info ] [MainThread]: Using profiles dir at C:\Users\Evans Moseti\.dbt
+[0m15:21:11.600576 [info ] [MainThread]: Using profiles.yml file at C:\Users\Evans Moseti\.dbt\profiles.yml
+[0m15:21:11.602137 [info ] [MainThread]: Using dbt_project.yml file at C:\kev\udemy_courses\courses\dbt_project.yml
+[0m15:21:11.608665 [info ] [MainThread]: adapter type: duckdb
+[0m15:21:11.609821 [info ] [MainThread]: adapter version: 1.10.0
+[0m15:21:11.855590 [info ] [MainThread]: Configuration:
+[0m15:21:11.856790 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:21:11.857829 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:21:11.858784 [info ] [MainThread]: Required dependencies:
+[0m15:21:11.860107 [debug] [MainThread]: Executing "git --help"
+[0m15:21:11.941796 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:21:11.942725 [debug] [MainThread]: STDERR: "b''"
+[0m15:21:11.943364 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:21:11.944285 [info ] [MainThread]: Connection:
+[0m15:21:11.945242 [info ] [MainThread]:   database: udemy_stepik
+[0m15:21:11.946133 [info ] [MainThread]:   schema: main
+[0m15:21:11.946903 [info ] [MainThread]:   path: ./duckdb/udemy_stepik.duckdb
+[0m15:21:11.947714 [info ] [MainThread]:   config_options: None
+[0m15:21:11.948560 [info ] [MainThread]:   extensions: []
+[0m15:21:11.949524 [info ] [MainThread]:   settings: {}
+[0m15:21:11.952176 [info ] [MainThread]:   external_root: .
+[0m15:21:11.952996 [info ] [MainThread]:   use_credential_provider: None
+[0m15:21:11.953932 [info ] [MainThread]:   attach: None
+[0m15:21:11.954918 [info ] [MainThread]:   filesystems: None
+[0m15:21:11.955876 [info ] [MainThread]:   remote: None
+[0m15:21:11.956742 [info ] [MainThread]:   plugins: None
+[0m15:21:11.957513 [info ] [MainThread]:   disable_transactions: False
+[0m15:21:11.959255 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m15:21:12.446977 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m15:21:12.594985 [debug] [MainThread]: Using duckdb connection "debug"
+[0m15:21:12.595763 [debug] [MainThread]: On debug: select 1 as id
+[0m15:21:12.596279 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:21:12.648962 [debug] [MainThread]: SQL status: OK in 0.053 seconds
+[0m15:21:12.651528 [debug] [MainThread]: On debug: Close
+[0m15:21:12.652937 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m15:21:12.654371 [info ] [MainThread]: [32mAll checks passed![0m
+[0m15:21:12.657019 [debug] [MainThread]: Command `dbt debug` succeeded at 15:21:12.656747 after 1.79 seconds
+[0m15:21:12.657887 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m15:21:12.658798 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001905C4EDA70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001905C8383B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001905B203240>]}
+[0m15:21:12.659807 [debug] [MainThread]: Flushing usage events
+[0m15:21:14.369209 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:21:27.810743 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2A8492B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2B314B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2B99FD90>]}
+
+
+============================== 15:21:27.821141 | bffd6ac7-e430-43d5-ac96-f9d075849a80 ==============================
+[0m15:21:27.821141 [info ] [MainThread]: Running with dbt=1.11.2
+[0m15:21:27.822914 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt seed', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m15:21:28.547610 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'bffd6ac7-e430-43d5-ac96-f9d075849a80', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2ACF5810>]}
+[0m15:21:28.699998 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'bffd6ac7-e430-43d5-ac96-f9d075849a80', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2CC79480>]}
+[0m15:21:28.706654 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m15:21:29.212058 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m15:21:29.515474 [info ] [MainThread]: Unable to do partial parsing because a project config has changed
+[0m15:21:29.516609 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'bffd6ac7-e430-43d5-ac96-f9d075849a80', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2BA87250>]}
+[0m15:21:32.510919 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on
+'stg_stepik_courses' in package 'udemy_stepik_courses'
+(models\staging\staging.yml). Arguments to generic tests should be nested under
+the `arguments` property.
+[0m15:21:32.512891 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'bffd6ac7-e430-43d5-ac96-f9d075849a80', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2D3358B0>]}
+[0m15:21:32.784692 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'bffd6ac7-e430-43d5-ac96-f9d075849a80', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2D1E8130>]}
+[0m15:21:32.968593 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\udemy_courses\courses\target\manifest.json
+[0m15:21:32.973549 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\udemy_courses\courses\target\semantic_manifest.json
+[0m15:21:33.036705 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'bffd6ac7-e430-43d5-ac96-f9d075849a80', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2D447EE0>]}
+[0m15:21:33.037602 [info ] [MainThread]: Found 2 models, 2 seeds, 8 data tests, 472 macros
+[0m15:21:33.038717 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'bffd6ac7-e430-43d5-ac96-f9d075849a80', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2CD9E5D0>]}
+[0m15:21:33.042639 [info ] [MainThread]: 
+[0m15:21:33.043635 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:21:33.045230 [info ] [MainThread]: 
+[0m15:21:33.046439 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m15:21:33.058384 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_udemy_stepik'
+[0m15:21:33.218918 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik"
+[0m15:21:33.219606 [debug] [ThreadPool]: On list_udemy_stepik: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"udemy_stepik"'
+    
+  
+  
+[0m15:21:33.220201 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:21:33.320767 [debug] [ThreadPool]: SQL status: OK in 0.100 seconds
+[0m15:21:33.326237 [debug] [ThreadPool]: On list_udemy_stepik: Close
+[0m15:21:33.327341 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_udemy_stepik, now create_udemy_stepik_main)
+[0m15:21:33.328670 [debug] [ThreadPool]: Creating schema "database: "udemy_stepik"
+schema: "main"
+"
+[0m15:21:33.340850 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m15:21:33.341549 [debug] [ThreadPool]: On create_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "create_udemy_stepik_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='udemy_stepik'
+        and type='sqlite'
+    
+  
+[0m15:21:33.342126 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m15:21:33.345984 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m15:21:33.348460 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m15:21:33.349091 [debug] [ThreadPool]: On create_udemy_stepik_main: BEGIN
+[0m15:21:33.350057 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m15:21:33.350986 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m15:21:33.352088 [debug] [ThreadPool]: On create_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "create_udemy_stepik_main"} */
+
+    
+    
+        create schema if not exists "udemy_stepik"."main"
+    
+[0m15:21:33.356439 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m15:21:33.358096 [debug] [ThreadPool]: On create_udemy_stepik_main: COMMIT
+[0m15:21:33.358811 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m15:21:33.359347 [debug] [ThreadPool]: On create_udemy_stepik_main: COMMIT
+[0m15:21:33.360283 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m15:21:33.360871 [debug] [ThreadPool]: On create_udemy_stepik_main: Close
+[0m15:21:33.363365 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_udemy_stepik_main'
+[0m15:21:33.377066 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik_main"
+[0m15:21:33.377898 [debug] [ThreadPool]: On list_udemy_stepik_main: BEGIN
+[0m15:21:33.379719 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:21:33.381103 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:21:33.381908 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik_main"
+[0m15:21:33.382944 [debug] [ThreadPool]: On list_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik_main"} */
+select
+      'udemy_stepik' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'udemy_stepik'
+  
+[0m15:21:33.443658 [debug] [ThreadPool]: SQL status: OK in 0.060 seconds
+[0m15:21:33.446692 [debug] [ThreadPool]: On list_udemy_stepik_main: ROLLBACK
+[0m15:21:33.450070 [debug] [ThreadPool]: Failed to rollback 'list_udemy_stepik_main'
+[0m15:21:33.450726 [debug] [ThreadPool]: On list_udemy_stepik_main: Close
+[0m15:21:33.452425 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'bffd6ac7-e430-43d5-ac96-f9d075849a80', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2D658680>]}
+[0m15:21:33.453328 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:21:33.453913 [debug] [MainThread]: On master: BEGIN
+[0m15:21:33.454450 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:21:33.455485 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m15:21:33.456106 [debug] [MainThread]: On master: COMMIT
+[0m15:21:33.456639 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:21:33.457184 [debug] [MainThread]: On master: COMMIT
+[0m15:21:33.458059 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m15:21:33.458637 [debug] [MainThread]: On master: Close
+[0m15:21:33.467420 [debug] [Thread-1 (]: Began running node seed.udemy_stepik_courses.stepik_courses_data
+[0m15:21:33.468339 [info ] [Thread-1 (]: 1 of 2 START seed file main.stepik_courses_data ................................ [RUN]
+[0m15:21:33.469800 [debug] [Thread-1 (]: Acquiring new duckdb connection 'seed.udemy_stepik_courses.stepik_courses_data'
+[0m15:21:33.470538 [debug] [Thread-1 (]: Began compiling node seed.udemy_stepik_courses.stepik_courses_data
+[0m15:21:33.471226 [debug] [Thread-1 (]: Began executing node seed.udemy_stepik_courses.stepik_courses_data
+[0m15:21:33.727333 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:21:33.728113 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: BEGIN
+[0m15:21:33.728758 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m15:21:33.730382 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:21:33.731187 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:21:33.731907 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "node_id": "seed.udemy_stepik_courses.stepik_courses_data"} */
+
+    create table "udemy_stepik"."main"."stepik_courses_data" ("index" integer,"title" text,"description" text,"difficulty" text,"certificate_available" text,"students_count" text,"price" text,"rating" float8,"reviews_count" text,"source" text,"course" text)
+  
+[0m15:21:33.745268 [debug] [Thread-1 (]: SQL status: OK in 0.012 seconds
+[0m15:21:33.770248 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:21:33.771174 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: 
+          COPY "udemy_stepik"."main"."stepik_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\stepik_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m15:21:33.876544 [debug] [Thread-1 (]: SQL status: OK in 0.104 seconds
+[0m15:21:33.889433 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:21:33.922349 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: COMMIT
+[0m15:21:33.923120 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:21:33.923804 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: COMMIT
+[0m15:21:33.948131 [debug] [Thread-1 (]: SQL status: OK in 0.024 seconds
+[0m15:21:33.951528 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: Close
+[0m15:21:33.955364 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bffd6ac7-e430-43d5-ac96-f9d075849a80', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2AC7B930>]}
+[0m15:21:33.956537 [info ] [Thread-1 (]: 1 of 2 OK loaded seed file main.stepik_courses_data ............................ [[32mINSERT 2056[0m in 0.48s]
+[0m15:21:33.958488 [debug] [Thread-1 (]: Finished running node seed.udemy_stepik_courses.stepik_courses_data
+[0m15:21:33.959328 [debug] [Thread-1 (]: Began running node seed.udemy_stepik_courses.udemy_courses_data
+[0m15:21:33.960429 [info ] [Thread-1 (]: 2 of 2 START seed file main.udemy_courses_data ................................. [RUN]
+[0m15:21:33.961708 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.udemy_stepik_courses.stepik_courses_data, now seed.udemy_stepik_courses.udemy_courses_data)
+[0m15:21:33.962672 [debug] [Thread-1 (]: Began compiling node seed.udemy_stepik_courses.udemy_courses_data
+[0m15:21:33.963454 [debug] [Thread-1 (]: Began executing node seed.udemy_stepik_courses.udemy_courses_data
+[0m15:21:34.320124 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m15:21:34.320873 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: BEGIN
+[0m15:21:34.321521 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:21:34.322600 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:21:34.323304 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m15:21:34.324000 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "node_id": "seed.udemy_stepik_courses.udemy_courses_data"} */
+
+    create table "udemy_stepik"."main"."udemy_courses_data" ("index" text,"title" text,"description" text,"difficulty" text,"certificate_available" boolean,"students" text,"price" integer,"rating" integer,"reviews_count" integer,"source" text,"course" text)
+  
+[0m15:21:34.325297 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:21:34.328337 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m15:21:34.329120 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: 
+          COPY "udemy_stepik"."main"."udemy_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m15:21:34.396967 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: 
+          COPY "udemy_stepik"."main"."udemy_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+[0m15:21:34.397771 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m15:21:34.398676 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: ROLLBACK
+[0m15:21:34.462288 [debug] [Thread-1 (]: Failed to rollback 'seed.udemy_stepik_courses.udemy_courses_data'
+[0m15:21:34.463030 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: Close
+[0m15:21:34.473362 [debug] [Thread-1 (]: Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  
+[0m15:21:34.474301 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bffd6ac7-e430-43d5-ac96-f9d075849a80', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2D6F65D0>]}
+[0m15:21:34.475614 [error] [Thread-1 (]: 2 of 2 ERROR loading seed file main.udemy_courses_data ......................... [[31mERROR[0m in 0.51s]
+[0m15:21:34.477211 [debug] [Thread-1 (]: Finished running node seed.udemy_stepik_courses.udemy_courses_data
+[0m15:21:34.478605 [debug] [Thread-4 (]: Marking all children of 'seed.udemy_stepik_courses.udemy_courses_data' to be skipped because of status 'error'.  Reason: Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  .
+[0m15:21:34.482157 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:21:34.483684 [debug] [MainThread]: On master: BEGIN
+[0m15:21:34.484707 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m15:21:34.486440 [debug] [MainThread]: SQL status: OK in 0.002 seconds
+[0m15:21:34.487456 [debug] [MainThread]: On master: COMMIT
+[0m15:21:34.488699 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:21:34.489828 [debug] [MainThread]: On master: COMMIT
+[0m15:21:34.491240 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m15:21:34.492083 [debug] [MainThread]: On master: Close
+[0m15:21:34.493036 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:21:34.493766 [debug] [MainThread]: Connection 'create_udemy_stepik_main' was properly closed.
+[0m15:21:34.494203 [debug] [MainThread]: Connection 'list_udemy_stepik_main' was properly closed.
+[0m15:21:34.495468 [debug] [MainThread]: Connection 'seed.udemy_stepik_courses.udemy_courses_data' was properly closed.
+[0m15:21:34.497439 [info ] [MainThread]: 
+[0m15:21:34.498566 [info ] [MainThread]: Finished running 2 seeds in 0 hours 0 minutes and 1.45 seconds (1.45s).
+[0m15:21:34.500891 [debug] [MainThread]: Command end result
+[0m15:21:34.584983 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\udemy_courses\courses\target\manifest.json
+[0m15:21:34.589269 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\udemy_courses\courses\target\semantic_manifest.json
+[0m15:21:34.603930 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\udemy_courses\courses\target\run_results.json
+[0m15:21:34.604759 [info ] [MainThread]: 
+[0m15:21:34.605817 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m15:21:34.606804 [info ] [MainThread]: 
+[0m15:21:34.607783 [error] [MainThread]: [31mFailure in seed udemy_courses_data (seeds\udemy_courses_data.csv)[0m
+[0m15:21:34.608980 [error] [MainThread]:   Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  
+[0m15:21:34.615881 [info ] [MainThread]: 
+[0m15:21:34.617244 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=2
+[0m15:21:34.620861 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m15:21:34.631510 [debug] [MainThread]: Command `dbt seed` failed at 15:21:34.631134 after 7.07 seconds
+[0m15:21:34.632696 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2BA2C440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A25282040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014A2D42F110>]}
+[0m15:21:34.633990 [debug] [MainThread]: Flushing usage events
+[0m15:21:36.250989 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:32:53.365825 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E8CE592B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E8D924B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E8DFAFD90>]}
+
+
+============================== 15:32:53.382981 | 391ea5e4-c1c4-48b7-bc14-fef2db169db1 ==============================
+[0m15:32:53.382981 [info ] [MainThread]: Running with dbt=1.11.2
+[0m15:32:53.384592 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt seed', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m15:32:54.093586 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '391ea5e4-c1c4-48b7-bc14-fef2db169db1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E8D305810>]}
+[0m15:32:54.226843 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '391ea5e4-c1c4-48b7-bc14-fef2db169db1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E8F245480>]}
+[0m15:32:54.234131 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m15:32:54.691285 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m15:32:55.049818 [info ] [MainThread]: Unable to do partial parsing because a project config has changed
+[0m15:32:55.051112 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '391ea5e4-c1c4-48b7-bc14-fef2db169db1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E8E097250>]}
+[0m15:32:58.138152 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- seeds.udemy_stepik_courses.udemy_courses_data.column_types
+- seeds.udemy_stepik_courses.stepik_courses_data.column_types
+[0m15:32:58.151356 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '391ea5e4-c1c4-48b7-bc14-fef2db169db1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E8F66F4D0>]}
+[0m15:32:58.333618 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\udemy_courses\courses\target\manifest.json
+[0m15:32:58.343853 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\udemy_courses\courses\target\semantic_manifest.json
+[0m15:32:58.413626 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '391ea5e4-c1c4-48b7-bc14-fef2db169db1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E8F9733F0>]}
+[0m15:32:58.414501 [info ] [MainThread]: Found 2 models, 2 seeds, 10 data tests, 472 macros
+[0m15:32:58.415741 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '391ea5e4-c1c4-48b7-bc14-fef2db169db1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E8F9C3EE0>]}
+[0m15:32:58.419733 [info ] [MainThread]: 
+[0m15:32:58.420812 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:32:58.422320 [info ] [MainThread]: 
+[0m15:32:58.423966 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m15:32:58.439013 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_udemy_stepik'
+[0m15:32:58.590597 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik"
+[0m15:32:58.591217 [debug] [ThreadPool]: On list_udemy_stepik: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"udemy_stepik"'
+    
+  
+  
+[0m15:32:58.591723 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:32:58.669169 [debug] [ThreadPool]: SQL status: OK in 0.077 seconds
+[0m15:32:58.671872 [debug] [ThreadPool]: On list_udemy_stepik: Close
+[0m15:32:58.672969 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_udemy_stepik, now create_udemy_stepik_main)
+[0m15:32:58.673793 [debug] [ThreadPool]: Creating schema "database: "udemy_stepik"
+schema: "main"
+"
+[0m15:32:58.686825 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m15:32:58.687572 [debug] [ThreadPool]: On create_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "create_udemy_stepik_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='udemy_stepik'
+        and type='sqlite'
+    
+  
+[0m15:32:58.688195 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m15:32:58.690448 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m15:32:58.692769 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m15:32:58.693431 [debug] [ThreadPool]: On create_udemy_stepik_main: BEGIN
+[0m15:32:58.694514 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m15:32:58.695273 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m15:32:58.695936 [debug] [ThreadPool]: On create_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "create_udemy_stepik_main"} */
+
+    
+    
+        create schema if not exists "udemy_stepik"."main"
+    
+[0m15:32:58.698896 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m15:32:58.700617 [debug] [ThreadPool]: On create_udemy_stepik_main: COMMIT
+[0m15:32:58.701249 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m15:32:58.701835 [debug] [ThreadPool]: On create_udemy_stepik_main: COMMIT
+[0m15:32:58.702873 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m15:32:58.703495 [debug] [ThreadPool]: On create_udemy_stepik_main: Close
+[0m15:32:58.707012 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_udemy_stepik_main'
+[0m15:32:58.716817 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik_main"
+[0m15:32:58.717462 [debug] [ThreadPool]: On list_udemy_stepik_main: BEGIN
+[0m15:32:58.718675 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:32:58.719748 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:32:58.720382 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik_main"
+[0m15:32:58.721005 [debug] [ThreadPool]: On list_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik_main"} */
+select
+      'udemy_stepik' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'udemy_stepik'
+  
+[0m15:32:58.760349 [debug] [ThreadPool]: SQL status: OK in 0.039 seconds
+[0m15:32:58.762823 [debug] [ThreadPool]: On list_udemy_stepik_main: ROLLBACK
+[0m15:32:58.765278 [debug] [ThreadPool]: Failed to rollback 'list_udemy_stepik_main'
+[0m15:32:58.765928 [debug] [ThreadPool]: On list_udemy_stepik_main: Close
+[0m15:32:58.767662 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '391ea5e4-c1c4-48b7-bc14-fef2db169db1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E8F8574D0>]}
+[0m15:32:58.769181 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:32:58.769886 [debug] [MainThread]: On master: BEGIN
+[0m15:32:58.770408 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:32:58.771388 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m15:32:58.771988 [debug] [MainThread]: On master: COMMIT
+[0m15:32:58.772533 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:32:58.773041 [debug] [MainThread]: On master: COMMIT
+[0m15:32:58.774022 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m15:32:58.774631 [debug] [MainThread]: On master: Close
+[0m15:32:58.781728 [debug] [Thread-1 (]: Began running node seed.udemy_stepik_courses.stepik_courses_data
+[0m15:32:58.782683 [info ] [Thread-1 (]: 1 of 2 START seed file main.stepik_courses_data ................................ [RUN]
+[0m15:32:58.784279 [debug] [Thread-1 (]: Acquiring new duckdb connection 'seed.udemy_stepik_courses.stepik_courses_data'
+[0m15:32:58.785359 [debug] [Thread-1 (]: Began compiling node seed.udemy_stepik_courses.stepik_courses_data
+[0m15:32:58.786299 [debug] [Thread-1 (]: Began executing node seed.udemy_stepik_courses.stepik_courses_data
+[0m15:32:59.022492 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:32:59.023350 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: BEGIN
+[0m15:32:59.024064 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m15:32:59.025627 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:32:59.026845 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:32:59.027998 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "node_id": "seed.udemy_stepik_courses.stepik_courses_data"} */
+truncate table "udemy_stepik"."main"."stepik_courses_data"
+[0m15:32:59.042567 [debug] [Thread-1 (]: SQL status: OK in 0.014 seconds
+[0m15:32:59.064508 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:32:59.065321 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: 
+          COPY "udemy_stepik"."main"."stepik_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\stepik_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m15:32:59.137937 [debug] [Thread-1 (]: SQL status: OK in 0.072 seconds
+[0m15:32:59.149033 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:32:59.173029 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: COMMIT
+[0m15:32:59.173863 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:32:59.174551 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: COMMIT
+[0m15:32:59.203236 [debug] [Thread-1 (]: SQL status: OK in 0.028 seconds
+[0m15:32:59.206667 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: Close
+[0m15:32:59.210543 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '391ea5e4-c1c4-48b7-bc14-fef2db169db1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E90F25FF0>]}
+[0m15:32:59.211701 [info ] [Thread-1 (]: 1 of 2 OK loaded seed file main.stepik_courses_data ............................ [[32mINSERT 2056[0m in 0.42s]
+[0m15:32:59.213542 [debug] [Thread-1 (]: Finished running node seed.udemy_stepik_courses.stepik_courses_data
+[0m15:32:59.214401 [debug] [Thread-1 (]: Began running node seed.udemy_stepik_courses.udemy_courses_data
+[0m15:32:59.215617 [info ] [Thread-1 (]: 2 of 2 START seed file main.udemy_courses_data ................................. [RUN]
+[0m15:32:59.216993 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.udemy_stepik_courses.stepik_courses_data, now seed.udemy_stepik_courses.udemy_courses_data)
+[0m15:32:59.217739 [debug] [Thread-1 (]: Began compiling node seed.udemy_stepik_courses.udemy_courses_data
+[0m15:32:59.218442 [debug] [Thread-1 (]: Began executing node seed.udemy_stepik_courses.udemy_courses_data
+[0m15:32:59.557802 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m15:32:59.558666 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: BEGIN
+[0m15:32:59.559393 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:32:59.560770 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:32:59.561510 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m15:32:59.562278 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "node_id": "seed.udemy_stepik_courses.udemy_courses_data"} */
+
+    create table "udemy_stepik"."main"."udemy_courses_data" ("index" text,"title" text,"description" text,"difficulty" text,"certificate_available" boolean,"students" text,"price" integer,"rating" integer,"reviews_count" integer,"source" text,"course" text)
+  
+[0m15:32:59.564534 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:32:59.567290 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m15:32:59.568041 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: 
+          COPY "udemy_stepik"."main"."udemy_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m15:32:59.628252 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: 
+          COPY "udemy_stepik"."main"."udemy_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+[0m15:32:59.629302 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m15:32:59.630188 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: ROLLBACK
+[0m15:32:59.667155 [debug] [Thread-1 (]: Failed to rollback 'seed.udemy_stepik_courses.udemy_courses_data'
+[0m15:32:59.667895 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: Close
+[0m15:32:59.678554 [debug] [Thread-1 (]: Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  
+[0m15:32:59.679605 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '391ea5e4-c1c4-48b7-bc14-fef2db169db1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E923098B0>]}
+[0m15:32:59.680620 [error] [Thread-1 (]: 2 of 2 ERROR loading seed file main.udemy_courses_data ......................... [[31mERROR[0m in 0.46s]
+[0m15:32:59.682645 [debug] [Thread-1 (]: Finished running node seed.udemy_stepik_courses.udemy_courses_data
+[0m15:32:59.683725 [debug] [Thread-4 (]: Marking all children of 'seed.udemy_stepik_courses.udemy_courses_data' to be skipped because of status 'error'.  Reason: Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  .
+[0m15:32:59.686846 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:32:59.687639 [debug] [MainThread]: On master: BEGIN
+[0m15:32:59.688519 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m15:32:59.689698 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m15:32:59.691428 [debug] [MainThread]: On master: COMMIT
+[0m15:32:59.692542 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:32:59.693374 [debug] [MainThread]: On master: COMMIT
+[0m15:32:59.694459 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m15:32:59.695549 [debug] [MainThread]: On master: Close
+[0m15:32:59.696232 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:32:59.696783 [debug] [MainThread]: Connection 'create_udemy_stepik_main' was properly closed.
+[0m15:32:59.697283 [debug] [MainThread]: Connection 'list_udemy_stepik_main' was properly closed.
+[0m15:32:59.697756 [debug] [MainThread]: Connection 'seed.udemy_stepik_courses.udemy_courses_data' was properly closed.
+[0m15:32:59.699542 [info ] [MainThread]: 
+[0m15:32:59.702376 [info ] [MainThread]: Finished running 2 seeds in 0 hours 0 minutes and 1.27 seconds (1.27s).
+[0m15:32:59.704856 [debug] [MainThread]: Command end result
+[0m15:32:59.772675 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\udemy_courses\courses\target\manifest.json
+[0m15:32:59.777480 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\udemy_courses\courses\target\semantic_manifest.json
+[0m15:32:59.798023 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\udemy_courses\courses\target\run_results.json
+[0m15:32:59.798788 [info ] [MainThread]: 
+[0m15:32:59.802557 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m15:32:59.804014 [info ] [MainThread]: 
+[0m15:32:59.806724 [error] [MainThread]: [31mFailure in seed udemy_courses_data (seeds\udemy_courses_data.csv)[0m
+[0m15:32:59.809198 [error] [MainThread]:   Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  
+[0m15:32:59.822245 [info ] [MainThread]: 
+[0m15:32:59.823446 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=2
+[0m15:32:59.825475 [debug] [MainThread]: Command `dbt seed` failed at 15:32:59.825257 after 6.72 seconds
+[0m15:32:59.826158 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E8F9A97D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E8F7F5F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027E8E030440>]}
+[0m15:32:59.827149 [debug] [MainThread]: Flushing usage events
+[0m15:33:01.469165 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:34:45.831566 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000286755492B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028676010B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002867669FD90>]}
+
+
+============================== 15:34:45.841751 | d216b8b1-45ce-4c61-9fc0-7d3f9237abdc ==============================
+[0m15:34:45.841751 [info ] [MainThread]: Running with dbt=1.11.2
+[0m15:34:45.843383 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt clean', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m15:34:45.851279 [warn ] [MainThread]: [[33mWARNING[0m][MissingPlusPrefixDeprecation]: Deprecated functionality
+Missing '+' prefix on `students_count` found at
+`stepik_courses_data.column_types.students_count` in file
+`C:\kev\udemy_courses\courses\dbt_project.yml`. Hierarchical config values
+without a '+' prefix are deprecated in dbt_project.yml.
+[0m15:34:45.853903 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'd216b8b1-45ce-4c61-9fc0-7d3f9237abdc', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000286766BA650>]}
+[0m15:34:46.179648 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd216b8b1-45ce-4c61-9fc0-7d3f9237abdc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028676537DF0>]}
+[0m15:34:46.214186 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+        The default package install path has changed from `dbt_modules` to
+`dbt_packages`.         Please update `clean-targets` in `dbt_project.yml` and
+check `.gitignore` as well.         Or, set `packages-install-path: dbt_modules`
+if you'd like to keep the current value.
+[0m15:34:46.216196 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'd216b8b1-45ce-4c61-9fc0-7d3f9237abdc', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028676626E50>]}
+[0m15:34:46.227805 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingPlusPrefixDeprecation: 22 occurrences
+- PackageInstallPathDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m15:34:46.237458 [debug] [MainThread]: Command `dbt clean` succeeded at 15:34:46.237166 after 0.67 seconds
+[0m15:34:46.238172 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000286765BBD40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000286765BB5C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028676557E70>]}
+[0m15:34:46.238827 [debug] [MainThread]: Flushing usage events
+[0m15:34:47.814899 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:35:03.449978 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2B1FD2B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2BCC4B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2C34FD90>]}
+
+
+============================== 15:35:03.458136 | cb85f618-f266-48aa-882e-5ea253bbd333 ==============================
+[0m15:35:03.458136 [info ] [MainThread]: Running with dbt=1.11.2
+[0m15:35:03.459570 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt seed', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m15:35:03.927849 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'cb85f618-f266-48aa-882e-5ea253bbd333', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2B6A5810>]}
+[0m15:35:04.053125 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'cb85f618-f266-48aa-882e-5ea253bbd333', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2C599480>]}
+[0m15:35:04.057822 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m15:35:04.491788 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m15:35:04.493659 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m15:35:04.494718 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'cb85f618-f266-48aa-882e-5ea253bbd333', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2C434850>]}
+[0m15:35:07.758643 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- seeds.stepik_courses_data.column_types
+- seeds.udemy_courses_data.column_types
+[0m15:35:07.777163 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'cb85f618-f266-48aa-882e-5ea253bbd333', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2D7F36B0>]}
+[0m15:35:07.997833 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\udemy_courses\courses\target\manifest.json
+[0m15:35:08.010948 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\udemy_courses\courses\target\semantic_manifest.json
+[0m15:35:08.079168 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'cb85f618-f266-48aa-882e-5ea253bbd333', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2DD149F0>]}
+[0m15:35:08.080267 [info ] [MainThread]: Found 2 models, 2 seeds, 10 data tests, 472 macros
+[0m15:35:08.081925 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'cb85f618-f266-48aa-882e-5ea253bbd333', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2C476750>]}
+[0m15:35:08.086379 [info ] [MainThread]: 
+[0m15:35:08.087350 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m15:35:08.089083 [info ] [MainThread]: 
+[0m15:35:08.091215 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m15:35:08.112831 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_udemy_stepik'
+[0m15:35:08.276903 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik"
+[0m15:35:08.277909 [debug] [ThreadPool]: On list_udemy_stepik: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"udemy_stepik"'
+    
+  
+  
+[0m15:35:08.278781 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:35:08.326448 [debug] [ThreadPool]: SQL status: OK in 0.048 seconds
+[0m15:35:08.328703 [debug] [ThreadPool]: On list_udemy_stepik: Close
+[0m15:35:08.329898 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_udemy_stepik, now create_udemy_stepik_main)
+[0m15:35:08.330736 [debug] [ThreadPool]: Creating schema "database: "udemy_stepik"
+schema: "main"
+"
+[0m15:35:08.345090 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m15:35:08.345914 [debug] [ThreadPool]: On create_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "create_udemy_stepik_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='udemy_stepik'
+        and type='sqlite'
+    
+  
+[0m15:35:08.346564 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m15:35:08.348396 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m15:35:08.351993 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m15:35:08.352949 [debug] [ThreadPool]: On create_udemy_stepik_main: BEGIN
+[0m15:35:08.354356 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:35:08.355255 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m15:35:08.358546 [debug] [ThreadPool]: On create_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "create_udemy_stepik_main"} */
+
+    
+    
+        create schema if not exists "udemy_stepik"."main"
+    
+[0m15:35:08.361059 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:35:08.363804 [debug] [ThreadPool]: On create_udemy_stepik_main: COMMIT
+[0m15:35:08.365751 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m15:35:08.366794 [debug] [ThreadPool]: On create_udemy_stepik_main: COMMIT
+[0m15:35:08.368510 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:35:08.369772 [debug] [ThreadPool]: On create_udemy_stepik_main: Close
+[0m15:35:08.373478 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_udemy_stepik_main'
+[0m15:35:08.388465 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik_main"
+[0m15:35:08.389312 [debug] [ThreadPool]: On list_udemy_stepik_main: BEGIN
+[0m15:35:08.390832 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:35:08.391977 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m15:35:08.392622 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik_main"
+[0m15:35:08.393249 [debug] [ThreadPool]: On list_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik_main"} */
+select
+      'udemy_stepik' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'udemy_stepik'
+  
+[0m15:35:08.443378 [debug] [ThreadPool]: SQL status: OK in 0.049 seconds
+[0m15:35:08.446818 [debug] [ThreadPool]: On list_udemy_stepik_main: ROLLBACK
+[0m15:35:08.448659 [debug] [ThreadPool]: Failed to rollback 'list_udemy_stepik_main'
+[0m15:35:08.449313 [debug] [ThreadPool]: On list_udemy_stepik_main: Close
+[0m15:35:08.453425 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'cb85f618-f266-48aa-882e-5ea253bbd333', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2DD41910>]}
+[0m15:35:08.454558 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:35:08.455344 [debug] [MainThread]: On master: BEGIN
+[0m15:35:08.456088 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:35:08.457364 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m15:35:08.458239 [debug] [MainThread]: On master: COMMIT
+[0m15:35:08.459130 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:35:08.460583 [debug] [MainThread]: On master: COMMIT
+[0m15:35:08.462168 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m15:35:08.463101 [debug] [MainThread]: On master: Close
+[0m15:35:08.471185 [debug] [Thread-1 (]: Began running node seed.udemy_stepik_courses.stepik_courses_data
+[0m15:35:08.472958 [info ] [Thread-1 (]: 1 of 2 START seed file main.stepik_courses_data ................................ [RUN]
+[0m15:35:08.475760 [debug] [Thread-1 (]: Acquiring new duckdb connection 'seed.udemy_stepik_courses.stepik_courses_data'
+[0m15:35:08.476983 [debug] [Thread-1 (]: Began compiling node seed.udemy_stepik_courses.stepik_courses_data
+[0m15:35:08.478229 [debug] [Thread-1 (]: Began executing node seed.udemy_stepik_courses.stepik_courses_data
+[0m15:35:08.730957 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:35:08.732045 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: BEGIN
+[0m15:35:08.733103 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m15:35:08.735218 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:35:08.736316 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:35:08.737073 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "node_id": "seed.udemy_stepik_courses.stepik_courses_data"} */
+truncate table "udemy_stepik"."main"."stepik_courses_data"
+[0m15:35:08.739030 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:35:08.761847 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:35:08.762622 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: 
+          COPY "udemy_stepik"."main"."stepik_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\stepik_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m15:35:08.822555 [debug] [Thread-1 (]: SQL status: OK in 0.059 seconds
+[0m15:35:08.832969 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:35:08.862353 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: COMMIT
+[0m15:35:08.863411 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m15:35:08.864372 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: COMMIT
+[0m15:35:08.895028 [debug] [Thread-1 (]: SQL status: OK in 0.030 seconds
+[0m15:35:08.899074 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: Close
+[0m15:35:08.903588 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'cb85f618-f266-48aa-882e-5ea253bbd333', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2F24B070>]}
+[0m15:35:08.904686 [info ] [Thread-1 (]: 1 of 2 OK loaded seed file main.stepik_courses_data ............................ [[32mINSERT 2056[0m in 0.43s]
+[0m15:35:08.907522 [debug] [Thread-1 (]: Finished running node seed.udemy_stepik_courses.stepik_courses_data
+[0m15:35:08.908767 [debug] [Thread-1 (]: Began running node seed.udemy_stepik_courses.udemy_courses_data
+[0m15:35:08.910282 [info ] [Thread-1 (]: 2 of 2 START seed file main.udemy_courses_data ................................. [RUN]
+[0m15:35:08.911918 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.udemy_stepik_courses.stepik_courses_data, now seed.udemy_stepik_courses.udemy_courses_data)
+[0m15:35:08.913313 [debug] [Thread-1 (]: Began compiling node seed.udemy_stepik_courses.udemy_courses_data
+[0m15:35:08.914649 [debug] [Thread-1 (]: Began executing node seed.udemy_stepik_courses.udemy_courses_data
+[0m15:35:09.312888 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m15:35:09.313923 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: BEGIN
+[0m15:35:09.314864 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m15:35:09.316537 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m15:35:09.317618 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m15:35:09.318667 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "node_id": "seed.udemy_stepik_courses.udemy_courses_data"} */
+
+    create table "udemy_stepik"."main"."udemy_courses_data" ("index" text,"title" text,"description" text,"difficulty" text,"certificate_available" boolean,"students" text,"price" integer,"rating" integer,"reviews_count" integer,"source" text,"course" text)
+  
+[0m15:35:09.320619 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m15:35:09.323568 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m15:35:09.324589 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: 
+          COPY "udemy_stepik"."main"."udemy_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m15:35:09.390246 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: 
+          COPY "udemy_stepik"."main"."udemy_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+[0m15:35:09.391307 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m15:35:09.392551 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: ROLLBACK
+[0m15:35:09.414118 [debug] [Thread-1 (]: Failed to rollback 'seed.udemy_stepik_courses.udemy_courses_data'
+[0m15:35:09.415291 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: Close
+[0m15:35:09.429115 [debug] [Thread-1 (]: Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  
+[0m15:35:09.432055 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'cb85f618-f266-48aa-882e-5ea253bbd333', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2E0A4410>]}
+[0m15:35:09.433922 [error] [Thread-1 (]: 2 of 2 ERROR loading seed file main.udemy_courses_data ......................... [[31mERROR[0m in 0.52s]
+[0m15:35:09.437454 [debug] [Thread-1 (]: Finished running node seed.udemy_stepik_courses.udemy_courses_data
+[0m15:35:09.439583 [debug] [Thread-4 (]: Marking all children of 'seed.udemy_stepik_courses.udemy_courses_data' to be skipped because of status 'error'.  Reason: Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  .
+[0m15:35:09.443799 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:35:09.444753 [debug] [MainThread]: On master: BEGIN
+[0m15:35:09.445938 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m15:35:09.447648 [debug] [MainThread]: SQL status: OK in 0.002 seconds
+[0m15:35:09.448547 [debug] [MainThread]: On master: COMMIT
+[0m15:35:09.449352 [debug] [MainThread]: Using duckdb connection "master"
+[0m15:35:09.450196 [debug] [MainThread]: On master: COMMIT
+[0m15:35:09.451841 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m15:35:09.452761 [debug] [MainThread]: On master: Close
+[0m15:35:09.453825 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:35:09.454805 [debug] [MainThread]: Connection 'create_udemy_stepik_main' was properly closed.
+[0m15:35:09.455767 [debug] [MainThread]: Connection 'list_udemy_stepik_main' was properly closed.
+[0m15:35:09.456685 [debug] [MainThread]: Connection 'seed.udemy_stepik_courses.udemy_courses_data' was properly closed.
+[0m15:35:09.457614 [info ] [MainThread]: 
+[0m15:35:09.458803 [info ] [MainThread]: Finished running 2 seeds in 0 hours 0 minutes and 1.37 seconds (1.37s).
+[0m15:35:09.462018 [debug] [MainThread]: Command end result
+[0m15:35:09.578209 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\udemy_courses\courses\target\manifest.json
+[0m15:35:09.592973 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\udemy_courses\courses\target\semantic_manifest.json
+[0m15:35:09.615950 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\udemy_courses\courses\target\run_results.json
+[0m15:35:09.616864 [info ] [MainThread]: 
+[0m15:35:09.639522 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m15:35:09.641458 [info ] [MainThread]: 
+[0m15:35:09.643466 [error] [MainThread]: [31mFailure in seed udemy_courses_data (seeds\udemy_courses_data.csv)[0m
+[0m15:35:09.645530 [error] [MainThread]:   Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  
+[0m15:35:09.669644 [info ] [MainThread]: 
+[0m15:35:09.671686 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=2
+[0m15:35:09.679759 [debug] [MainThread]: Command `dbt seed` failed at 15:35:09.679431 after 6.44 seconds
+[0m15:35:09.680798 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2C5AC350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F2DBF59D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023F25C32040>]}
+[0m15:35:09.681746 [debug] [MainThread]: Flushing usage events
+[0m15:35:11.259007 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:35:48.831220 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012ED53E92B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012ED5EB4B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012ED653FD90>]}
+
+
+============================== 15:35:48.838862 | 045c7160-4a0f-4dc6-a7c4-779f0fa481bc ==============================
+[0m15:35:48.838862 [info ] [MainThread]: Running with dbt=1.11.2
+[0m15:35:48.840462 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt clean', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m15:35:48.848550 [warn ] [MainThread]: [[33mWARNING[0m][MissingPlusPrefixDeprecation]: Deprecated functionality
+Missing '+' prefix on `index` found at `stepik_courses_data.column_types.index`
+in file `C:\kev\udemy_courses\courses\dbt_project.yml`. Hierarchical config
+values without a '+' prefix are deprecated in dbt_project.yml.
+[0m15:35:48.850790 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '045c7160-4a0f-4dc6-a7c4-779f0fa481bc', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012ED655E650>]}
+[0m15:35:49.124556 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '045c7160-4a0f-4dc6-a7c4-779f0fa481bc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012ED63D3DF0>]}
+[0m15:35:49.172211 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+        The default package install path has changed from `dbt_modules` to
+`dbt_packages`.         Please update `clean-targets` in `dbt_project.yml` and
+check `.gitignore` as well.         Or, set `packages-install-path: dbt_modules`
+if you'd like to keep the current value.
+[0m15:35:49.174070 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '045c7160-4a0f-4dc6-a7c4-779f0fa481bc', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012ED64C6E50>]}
+[0m15:35:49.186330 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingPlusPrefixDeprecation: 22 occurrences
+- PackageInstallPathDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m15:35:49.191098 [debug] [MainThread]: Command `dbt clean` succeeded at 15:35:49.190780 after 0.57 seconds
+[0m15:35:49.193723 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012ED645BD40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012ED645B5C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012ED63F7E70>]}
+[0m15:35:49.197727 [debug] [MainThread]: Flushing usage events
+[0m15:35:50.763214 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:36:00.603511 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024DA16592B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024DA2120B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024DA27AFD90>]}
+
+
+============================== 15:36:00.614182 | 7dd8231b-87c1-4a94-81f1-5d19ce14994b ==============================
+[0m15:36:00.614182 [info ] [MainThread]: Running with dbt=1.11.2
+[0m15:36:00.615919 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt seed', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m15:36:01.150443 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7dd8231b-87c1-4a94-81f1-5d19ce14994b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024DA1B05810>]}
+[0m15:36:01.273030 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7dd8231b-87c1-4a94-81f1-5d19ce14994b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024DA3AC9480>]}
+[0m15:36:01.277887 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m15:36:01.692539 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m15:36:01.694262 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m15:36:01.695820 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '7dd8231b-87c1-4a94-81f1-5d19ce14994b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024DA2894850>]}
+[0m15:36:01.702752 [error] [MainThread]: Encountered an error:
+'utf-8' codec can't decode byte 0xa0 in position 331: invalid start byte
+[0m15:36:01.719845 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\cli\requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\cli\requires.py", line 276, in wrapper
+    return func(*args, **kwargs)
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\cli\requires.py", line 321, in wrapper
+    return func(*args, **kwargs)
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\cli\requires.py", line 391, in wrapper
+    return func(*args, **kwargs)
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\cli\requires.py", line 368, in wrapper
+    return func(*args, **kwargs)
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\cli\requires.py", line 407, in wrapper
+    setup_manifest(ctx, write=write, write_perf_info=write_perf_info)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\cli\requires.py", line 434, in setup_manifest
+    ctx.obj["manifest"] = parse_manifest(
+                          ~~~~~~~~~~~~~~^
+        runtime_config,
+        ^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        active_integrations,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\parser\manifest.py", line 2257, in parse_manifest
+    manifest = ManifestLoader.get_full_manifest(
+        runtime_config,
+        write_perf_info=write_perf_info,
+    )
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\parser\manifest.py", line 323, in get_full_manifest
+    manifest = loader.load()
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\parser\manifest.py", line 370, in load
+    file_reader.read_files()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\parser\read_files.py", line 212, in read_files
+    self.read_files_for_project(project, file_types)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\parser\read_files.py", line 219, in read_files_for_project
+    project_files[file_type_info["parser"]] = read_files_for_parser(
+                                              ~~~~~~~~~~~~~~~~~~~~~^
+        project,
+        ^^^^^^^^
+    ...<4 lines>...
+        dbt_ignore_spec,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\parser\read_files.py", line 167, in read_files_for_parser
+    source_files = get_source_files(
+        project, dirs, extension, parse_ft, saved_files, ignore_spec
+    )
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\parser\read_files.py", line 148, in get_source_files
+    fb_list.append(load_seed_source_file(fp, project.project_name))
+                   ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt\parser\read_files.py", line 130, in load_seed_source_file
+    file_contents = load_file_contents(match.absolute_path, strip=True)
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt_common\record.py", line 538, in record_replay_wrapper
+    return func_to_record(*call_args, **kwargs)
+  File "C:\kev\udemy_courses\courses\venv\Lib\site-packages\dbt_common\clients\system.py", line 183, in load_file_contents
+    to_return = handle.read().decode("utf-8")
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xa0 in position 331: invalid start byte
+
+[0m15:36:01.737796 [debug] [MainThread]: Command `dbt seed` failed at 15:36:01.737462 after 1.35 seconds
+[0m15:36:01.741753 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024DA3CB0F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024DA3CB0B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024DA2667E70>]}
+[0m15:36:01.742618 [debug] [MainThread]: Flushing usage events
+[0m15:36:03.284532 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:33:24.438778 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026986E592B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026987924B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026987FAFD90>]}
+
+
+============================== 16:33:24.452906 | a0fa5dbc-9494-48a7-87ba-59ee6a404e24 ==============================
+[0m16:33:24.452906 [info ] [MainThread]: Running with dbt=1.11.2
+[0m16:33:24.454599 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'invocation_command': 'dbt seed', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m16:33:25.445443 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a0fa5dbc-9494-48a7-87ba-59ee6a404e24', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026987305810>]}
+[0m16:33:25.609852 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'a0fa5dbc-9494-48a7-87ba-59ee6a404e24', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269891C9480>]}
+[0m16:33:25.616750 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m16:33:27.360123 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m16:33:27.362113 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m16:33:27.363281 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'a0fa5dbc-9494-48a7-87ba-59ee6a404e24', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026989064850>]}
+[0m16:33:31.410149 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- seeds.udemy_courses_data.column_types
+- seeds.stepik_courses_data.column_types
+[0m16:33:31.425010 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'a0fa5dbc-9494-48a7-87ba-59ee6a404e24', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269893D76B0>]}
+[0m16:33:31.718122 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\udemy_courses\courses\target\manifest.json
+[0m16:33:31.726458 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\udemy_courses\courses\target\semantic_manifest.json
+[0m16:33:31.813779 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'a0fa5dbc-9494-48a7-87ba-59ee6a404e24', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269898F49F0>]}
+[0m16:33:31.815822 [info ] [MainThread]: Found 2 models, 2 seeds, 10 data tests, 472 macros
+[0m16:33:31.817567 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'a0fa5dbc-9494-48a7-87ba-59ee6a404e24', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269890A6750>]}
+[0m16:33:31.823312 [info ] [MainThread]: 
+[0m16:33:31.824296 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m16:33:31.825637 [info ] [MainThread]: 
+[0m16:33:31.827411 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m16:33:31.839128 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_udemy_stepik'
+[0m16:33:32.020506 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik"
+[0m16:33:32.022780 [debug] [ThreadPool]: On list_udemy_stepik: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"udemy_stepik"'
+    
+  
+  
+[0m16:33:32.023536 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:33:32.182805 [debug] [ThreadPool]: SQL status: OK in 0.159 seconds
+[0m16:33:32.185214 [debug] [ThreadPool]: On list_udemy_stepik: Close
+[0m16:33:32.186315 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_udemy_stepik, now create_udemy_stepik_main)
+[0m16:33:32.187514 [debug] [ThreadPool]: Creating schema "database: "udemy_stepik"
+schema: "main"
+"
+[0m16:33:32.203759 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m16:33:32.205048 [debug] [ThreadPool]: On create_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "create_udemy_stepik_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='udemy_stepik'
+        and type='sqlite'
+    
+  
+[0m16:33:32.206644 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m16:33:32.210490 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m16:33:32.215060 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m16:33:32.215995 [debug] [ThreadPool]: On create_udemy_stepik_main: BEGIN
+[0m16:33:32.218811 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m16:33:32.219834 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m16:33:32.220506 [debug] [ThreadPool]: On create_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "create_udemy_stepik_main"} */
+
+    
+    
+        create schema if not exists "udemy_stepik"."main"
+    
+[0m16:33:32.224388 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m16:33:32.227511 [debug] [ThreadPool]: On create_udemy_stepik_main: COMMIT
+[0m16:33:32.228263 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m16:33:32.228979 [debug] [ThreadPool]: On create_udemy_stepik_main: COMMIT
+[0m16:33:32.231809 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m16:33:32.232577 [debug] [ThreadPool]: On create_udemy_stepik_main: Close
+[0m16:33:32.235453 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_udemy_stepik_main'
+[0m16:33:32.250174 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik_main"
+[0m16:33:32.250799 [debug] [ThreadPool]: On list_udemy_stepik_main: BEGIN
+[0m16:33:32.252095 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:33:32.253243 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m16:33:32.253875 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik_main"
+[0m16:33:32.256733 [debug] [ThreadPool]: On list_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik_main"} */
+select
+      'udemy_stepik' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'udemy_stepik'
+  
+[0m16:33:32.302654 [debug] [ThreadPool]: SQL status: OK in 0.045 seconds
+[0m16:33:32.305210 [debug] [ThreadPool]: On list_udemy_stepik_main: ROLLBACK
+[0m16:33:32.311124 [debug] [ThreadPool]: Failed to rollback 'list_udemy_stepik_main'
+[0m16:33:32.312080 [debug] [ThreadPool]: On list_udemy_stepik_main: Close
+[0m16:33:32.313639 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'a0fa5dbc-9494-48a7-87ba-59ee6a404e24', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002698996D910>]}
+[0m16:33:32.314484 [debug] [MainThread]: Using duckdb connection "master"
+[0m16:33:32.314922 [debug] [MainThread]: On master: BEGIN
+[0m16:33:32.315286 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:33:32.316345 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m16:33:32.316990 [debug] [MainThread]: On master: COMMIT
+[0m16:33:32.317536 [debug] [MainThread]: Using duckdb connection "master"
+[0m16:33:32.318437 [debug] [MainThread]: On master: COMMIT
+[0m16:33:32.319324 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m16:33:32.319917 [debug] [MainThread]: On master: Close
+[0m16:33:32.330044 [debug] [Thread-1 (]: Began running node seed.udemy_stepik_courses.stepik_courses_data
+[0m16:33:32.331204 [info ] [Thread-1 (]: 1 of 2 START seed file main.stepik_courses_data ................................ [RUN]
+[0m16:33:32.332821 [debug] [Thread-1 (]: Acquiring new duckdb connection 'seed.udemy_stepik_courses.stepik_courses_data'
+[0m16:33:32.333656 [debug] [Thread-1 (]: Began compiling node seed.udemy_stepik_courses.stepik_courses_data
+[0m16:33:32.334509 [debug] [Thread-1 (]: Began executing node seed.udemy_stepik_courses.stepik_courses_data
+[0m16:33:32.584139 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m16:33:32.584777 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: BEGIN
+[0m16:33:32.585434 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m16:33:32.586969 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m16:33:32.587752 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m16:33:32.588430 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "node_id": "seed.udemy_stepik_courses.stepik_courses_data"} */
+truncate table "udemy_stepik"."main"."stepik_courses_data"
+[0m16:33:32.595361 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m16:33:32.620077 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m16:33:32.620859 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: 
+          COPY "udemy_stepik"."main"."stepik_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\stepik_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m16:33:32.690632 [debug] [Thread-1 (]: SQL status: OK in 0.068 seconds
+[0m16:33:32.701772 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.udemy_stepik_courses.stepik_courses_data"
+[0m16:33:32.726995 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: COMMIT
+[0m16:33:32.727850 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m16:33:32.728561 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: COMMIT
+[0m16:33:32.776336 [debug] [Thread-1 (]: SQL status: OK in 0.046 seconds
+[0m16:33:32.782544 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: Close
+[0m16:33:32.789074 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'a0fa5dbc-9494-48a7-87ba-59ee6a404e24', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002698AE47070>]}
+[0m16:33:32.792503 [info ] [Thread-1 (]: 1 of 2 OK loaded seed file main.stepik_courses_data ............................ [[32mINSERT 2056[0m in 0.45s]
+[0m16:33:32.795967 [debug] [Thread-1 (]: Finished running node seed.udemy_stepik_courses.stepik_courses_data
+[0m16:33:32.797100 [debug] [Thread-1 (]: Began running node seed.udemy_stepik_courses.udemy_courses_data
+[0m16:33:32.798503 [info ] [Thread-1 (]: 2 of 2 START seed file main.udemy_courses_data ................................. [RUN]
+[0m16:33:32.799986 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.udemy_stepik_courses.stepik_courses_data, now seed.udemy_stepik_courses.udemy_courses_data)
+[0m16:33:32.801394 [debug] [Thread-1 (]: Began compiling node seed.udemy_stepik_courses.udemy_courses_data
+[0m16:33:32.802477 [debug] [Thread-1 (]: Began executing node seed.udemy_stepik_courses.udemy_courses_data
+[0m16:33:33.231100 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m16:33:33.232859 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: BEGIN
+[0m16:33:33.233899 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m16:33:33.235944 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m16:33:33.237117 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m16:33:33.238110 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "node_id": "seed.udemy_stepik_courses.udemy_courses_data"} */
+
+    create table "udemy_stepik"."main"."udemy_courses_data" ("index" text,"title" text,"description" text,"difficulty" text,"certificate_available" boolean,"students" text,"price" integer,"rating" integer,"reviews_count" integer,"source" text,"course" text)
+  
+[0m16:33:33.240716 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m16:33:33.243542 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m16:33:33.244346 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: 
+          COPY "udemy_stepik"."main"."udemy_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m16:33:33.337067 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: 
+          COPY "udemy_stepik"."main"."udemy_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+[0m16:33:33.339011 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m16:33:33.340438 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: ROLLBACK
+[0m16:33:33.383563 [debug] [Thread-1 (]: Failed to rollback 'seed.udemy_stepik_courses.udemy_courses_data'
+[0m16:33:33.385364 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: Close
+[0m16:33:33.418053 [debug] [Thread-1 (]: Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  
+[0m16:33:33.419515 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'a0fa5dbc-9494-48a7-87ba-59ee6a404e24', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026989D0C410>]}
+[0m16:33:33.420668 [error] [Thread-1 (]: 2 of 2 ERROR loading seed file main.udemy_courses_data ......................... [[31mERROR[0m in 0.62s]
+[0m16:33:33.422398 [debug] [Thread-1 (]: Finished running node seed.udemy_stepik_courses.udemy_courses_data
+[0m16:33:33.424157 [debug] [Thread-4 (]: Marking all children of 'seed.udemy_stepik_courses.udemy_courses_data' to be skipped because of status 'error'.  Reason: Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  .
+[0m16:33:33.432822 [debug] [MainThread]: Using duckdb connection "master"
+[0m16:33:33.433763 [debug] [MainThread]: On master: BEGIN
+[0m16:33:33.434356 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m16:33:33.436076 [debug] [MainThread]: SQL status: OK in 0.002 seconds
+[0m16:33:33.437274 [debug] [MainThread]: On master: COMMIT
+[0m16:33:33.438090 [debug] [MainThread]: Using duckdb connection "master"
+[0m16:33:33.438704 [debug] [MainThread]: On master: COMMIT
+[0m16:33:33.439804 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m16:33:33.440395 [debug] [MainThread]: On master: Close
+[0m16:33:33.441085 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m16:33:33.441599 [debug] [MainThread]: Connection 'create_udemy_stepik_main' was properly closed.
+[0m16:33:33.442093 [debug] [MainThread]: Connection 'list_udemy_stepik_main' was properly closed.
+[0m16:33:33.447057 [debug] [MainThread]: Connection 'seed.udemy_stepik_courses.udemy_courses_data' was properly closed.
+[0m16:33:33.450187 [info ] [MainThread]: 
+[0m16:33:33.453414 [info ] [MainThread]: Finished running 2 seeds in 0 hours 0 minutes and 1.62 seconds (1.62s).
+[0m16:33:33.469840 [debug] [MainThread]: Command end result
+[0m16:33:33.569492 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\udemy_courses\courses\target\manifest.json
+[0m16:33:33.573844 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\udemy_courses\courses\target\semantic_manifest.json
+[0m16:33:33.588447 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\udemy_courses\courses\target\run_results.json
+[0m16:33:33.589113 [info ] [MainThread]: 
+[0m16:33:33.590660 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m16:33:33.596549 [info ] [MainThread]: 
+[0m16:33:33.598074 [error] [MainThread]: [31mFailure in seed udemy_courses_data (seeds\udemy_courses_data.csv)[0m
+[0m16:33:33.599689 [error] [MainThread]:   Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  
+[0m16:33:33.607935 [info ] [MainThread]: 
+[0m16:33:33.609079 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=2
+[0m16:33:33.615156 [debug] [MainThread]: Command `dbt seed` failed at 16:33:33.614794 after 9.58 seconds
+[0m16:33:33.618693 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269891D8350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000269897D19D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026989000440>]}
+[0m16:33:33.620307 [debug] [MainThread]: Flushing usage events
+[0m16:33:35.424302 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:44:54.318107 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E3D19D2B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E3DC60B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E3E2EFD90>]}
+
+
+============================== 16:44:54.329487 | 62859a2d-8105-4df6-99b8-6fb3ee1b9754 ==============================
+[0m16:44:54.329487 [info ] [MainThread]: Running with dbt=1.11.2
+[0m16:44:54.331110 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt clean', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m16:44:54.339751 [warn ] [MainThread]: [[33mWARNING[0m][MissingPlusPrefixDeprecation]: Deprecated functionality
+Missing '+' prefix on `rating` found at
+`stepik_courses_data.column_types.rating` in file
+`C:\kev\udemy_courses\courses\dbt_project.yml`. Hierarchical config values
+without a '+' prefix are deprecated in dbt_project.yml.
+[0m16:44:54.341965 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '62859a2d-8105-4df6-99b8-6fb3ee1b9754', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E3E30A650>]}
+[0m16:44:54.642272 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '62859a2d-8105-4df6-99b8-6fb3ee1b9754', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E3E18BDF0>]}
+[0m16:44:54.705081 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+        The default package install path has changed from `dbt_modules` to
+`dbt_packages`.         Please update `clean-targets` in `dbt_project.yml` and
+check `.gitignore` as well.         Or, set `packages-install-path: dbt_modules`
+if you'd like to keep the current value.
+[0m16:44:54.706593 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '62859a2d-8105-4df6-99b8-6fb3ee1b9754', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E3E272E50>]}
+[0m16:44:54.717339 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingPlusPrefixDeprecation: 22 occurrences
+- PackageInstallPathDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m16:44:54.722722 [debug] [MainThread]: Command `dbt clean` succeeded at 16:44:54.722443 after 0.64 seconds
+[0m16:44:54.723668 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E3E20BD40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E3E20B5C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022E3E1A7E70>]}
+[0m16:44:54.724938 [debug] [MainThread]: Flushing usage events
+[0m16:44:56.388561 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:45:06.270040 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A460AD92B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A4615A4B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A461C2FD90>]}
+
+
+============================== 16:45:06.278699 | bd2f0dea-96ec-4129-bf4a-9280dcb796eb ==============================
+[0m16:45:06.278699 [info ] [MainThread]: Running with dbt=1.11.2
+[0m16:45:06.280206 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt seed', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m16:45:06.977839 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'bd2f0dea-96ec-4129-bf4a-9280dcb796eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A460F65810>]}
+[0m16:45:07.108517 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'bd2f0dea-96ec-4129-bf4a-9280dcb796eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A462EF5480>]}
+[0m16:45:07.120892 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m16:45:07.563824 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m16:45:07.565809 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m16:45:07.567027 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'bd2f0dea-96ec-4129-bf4a-9280dcb796eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A462CE4850>]}
+[0m16:45:10.658877 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- seeds.stepik_courses_data.column_types
+- seeds.udemy_courses_data.column_types
+[0m16:45:10.669090 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'bd2f0dea-96ec-4129-bf4a-9280dcb796eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A4630E36B0>]}
+[0m16:45:10.862059 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\udemy_courses\courses\target\manifest.json
+[0m16:45:10.867654 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\udemy_courses\courses\target\semantic_manifest.json
+[0m16:45:10.929082 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'bd2f0dea-96ec-4129-bf4a-9280dcb796eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A4636049F0>]}
+[0m16:45:10.930119 [info ] [MainThread]: Found 2 models, 2 seeds, 10 data tests, 472 macros
+[0m16:45:10.931476 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'bd2f0dea-96ec-4129-bf4a-9280dcb796eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A462D26750>]}
+[0m16:45:10.936542 [info ] [MainThread]: 
+[0m16:45:10.938166 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m16:45:10.939155 [info ] [MainThread]: 
+[0m16:45:10.940743 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m16:45:10.951341 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_udemy_stepik'
+[0m16:45:11.118362 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik"
+[0m16:45:11.119034 [debug] [ThreadPool]: On list_udemy_stepik: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"udemy_stepik"'
+    
+  
+  
+[0m16:45:11.119605 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:45:11.198380 [debug] [ThreadPool]: SQL status: OK in 0.079 seconds
+[0m16:45:11.201636 [debug] [ThreadPool]: On list_udemy_stepik: Close
+[0m16:45:11.202836 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_udemy_stepik, now create_udemy_stepik_main)
+[0m16:45:11.204198 [debug] [ThreadPool]: Creating schema "database: "udemy_stepik"
+schema: "main"
+"
+[0m16:45:11.217305 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m16:45:11.218077 [debug] [ThreadPool]: On create_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "create_udemy_stepik_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='udemy_stepik'
+        and type='sqlite'
+    
+  
+[0m16:45:11.218641 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m16:45:11.221011 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m16:45:11.223351 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m16:45:11.224013 [debug] [ThreadPool]: On create_udemy_stepik_main: BEGIN
+[0m16:45:11.225103 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m16:45:11.225694 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m16:45:11.226256 [debug] [ThreadPool]: On create_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "create_udemy_stepik_main"} */
+
+    
+    
+        create schema if not exists "udemy_stepik"."main"
+    
+[0m16:45:11.228432 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m16:45:11.230173 [debug] [ThreadPool]: On create_udemy_stepik_main: COMMIT
+[0m16:45:11.230820 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m16:45:11.231187 [debug] [ThreadPool]: On create_udemy_stepik_main: COMMIT
+[0m16:45:11.232085 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m16:45:11.232680 [debug] [ThreadPool]: On create_udemy_stepik_main: Close
+[0m16:45:11.235131 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_udemy_stepik_main'
+[0m16:45:11.246255 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik_main"
+[0m16:45:11.247143 [debug] [ThreadPool]: On list_udemy_stepik_main: BEGIN
+[0m16:45:11.248963 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:45:11.250365 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m16:45:11.251323 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik_main"
+[0m16:45:11.252441 [debug] [ThreadPool]: On list_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik_main"} */
+select
+      'udemy_stepik' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'udemy_stepik'
+  
+[0m16:45:11.332588 [debug] [ThreadPool]: SQL status: OK in 0.079 seconds
+[0m16:45:11.336217 [debug] [ThreadPool]: On list_udemy_stepik_main: ROLLBACK
+[0m16:45:11.340094 [debug] [ThreadPool]: Failed to rollback 'list_udemy_stepik_main'
+[0m16:45:11.341012 [debug] [ThreadPool]: On list_udemy_stepik_main: Close
+[0m16:45:11.343137 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'bd2f0dea-96ec-4129-bf4a-9280dcb796eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A463669910>]}
+[0m16:45:11.344287 [debug] [MainThread]: Using duckdb connection "master"
+[0m16:45:11.345171 [debug] [MainThread]: On master: BEGIN
+[0m16:45:11.345974 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:45:11.347482 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m16:45:11.348346 [debug] [MainThread]: On master: COMMIT
+[0m16:45:11.349166 [debug] [MainThread]: Using duckdb connection "master"
+[0m16:45:11.349958 [debug] [MainThread]: On master: COMMIT
+[0m16:45:11.351313 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m16:45:11.352241 [debug] [MainThread]: On master: Close
+[0m16:45:11.414741 [debug] [Thread-1 (]: Began running node seed.udemy_stepik_courses.stepik_courses_data
+[0m16:45:11.416133 [info ] [Thread-1 (]: 1 of 2 START seed file main.stepik_courses_data ................................ [RUN]
+[0m16:45:11.418097 [debug] [Thread-1 (]: Acquiring new duckdb connection 'seed.udemy_stepik_courses.stepik_courses_data'
+[0m16:45:11.419082 [debug] [Thread-1 (]: Began compiling node seed.udemy_stepik_courses.stepik_courses_data
+[0m16:45:11.419871 [debug] [Thread-1 (]: Began executing node seed.udemy_stepik_courses.stepik_courses_data
+[0m16:45:11.663963 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m16:45:11.664696 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: BEGIN
+[0m16:45:11.665346 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m16:45:11.666767 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m16:45:11.667490 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m16:45:11.668260 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "node_id": "seed.udemy_stepik_courses.stepik_courses_data"} */
+truncate table "udemy_stepik"."main"."stepik_courses_data"
+[0m16:45:11.674902 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m16:45:11.698252 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m16:45:11.699062 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: 
+          COPY "udemy_stepik"."main"."stepik_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\stepik_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m16:45:11.772013 [debug] [Thread-1 (]: SQL status: OK in 0.072 seconds
+[0m16:45:11.783244 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.udemy_stepik_courses.stepik_courses_data"
+[0m16:45:11.804015 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: COMMIT
+[0m16:45:11.804667 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m16:45:11.805343 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: COMMIT
+[0m16:45:11.836131 [debug] [Thread-1 (]: SQL status: OK in 0.030 seconds
+[0m16:45:11.839555 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: Close
+[0m16:45:11.843750 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bd2f0dea-96ec-4129-bf4a-9280dcb796eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A464B3B070>]}
+[0m16:45:11.844803 [info ] [Thread-1 (]: 1 of 2 OK loaded seed file main.stepik_courses_data ............................ [[32mINSERT 2056[0m in 0.42s]
+[0m16:45:11.846603 [debug] [Thread-1 (]: Finished running node seed.udemy_stepik_courses.stepik_courses_data
+[0m16:45:11.847493 [debug] [Thread-1 (]: Began running node seed.udemy_stepik_courses.udemy_courses_data
+[0m16:45:11.848594 [info ] [Thread-1 (]: 2 of 2 START seed file main.udemy_courses_data ................................. [RUN]
+[0m16:45:11.849880 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.udemy_stepik_courses.stepik_courses_data, now seed.udemy_stepik_courses.udemy_courses_data)
+[0m16:45:11.851095 [debug] [Thread-1 (]: Began compiling node seed.udemy_stepik_courses.udemy_courses_data
+[0m16:45:11.852214 [debug] [Thread-1 (]: Began executing node seed.udemy_stepik_courses.udemy_courses_data
+[0m16:45:12.183686 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m16:45:12.184456 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: BEGIN
+[0m16:45:12.185112 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m16:45:12.186257 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m16:45:12.186990 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m16:45:12.187689 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "node_id": "seed.udemy_stepik_courses.udemy_courses_data"} */
+
+    create table "udemy_stepik"."main"."udemy_courses_data" ("index" text,"title" text,"description" text,"difficulty" text,"certificate_available" boolean,"students" text,"price" integer,"rating" integer,"reviews_count" integer,"source" text,"course" text)
+  
+[0m16:45:12.189925 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m16:45:12.192267 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m16:45:12.193720 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: 
+          COPY "udemy_stepik"."main"."udemy_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m16:45:12.262922 [debug] [Thread-1 (]: DuckDB adapter: Error running SQL: 
+          COPY "udemy_stepik"."main"."udemy_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+[0m16:45:12.263721 [debug] [Thread-1 (]: DuckDB adapter: Rolling back transaction.
+[0m16:45:12.264468 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: ROLLBACK
+[0m16:45:12.291176 [debug] [Thread-1 (]: Failed to rollback 'seed.udemy_stepik_courses.udemy_courses_data'
+[0m16:45:12.291948 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: Close
+[0m16:45:12.302286 [debug] [Thread-1 (]: Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  
+[0m16:45:12.303787 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'bd2f0dea-96ec-4129-bf4a-9280dcb796eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A463A1C410>]}
+[0m16:45:12.304912 [error] [Thread-1 (]: 2 of 2 ERROR loading seed file main.udemy_courses_data ......................... [[31mERROR[0m in 0.45s]
+[0m16:45:12.306725 [debug] [Thread-1 (]: Finished running node seed.udemy_stepik_courses.udemy_courses_data
+[0m16:45:12.307942 [debug] [Thread-4 (]: Marking all children of 'seed.udemy_stepik_courses.udemy_courses_data' to be skipped because of status 'error'.  Reason: Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  .
+[0m16:45:12.310938 [debug] [MainThread]: Using duckdb connection "master"
+[0m16:45:12.311560 [debug] [MainThread]: On master: BEGIN
+[0m16:45:12.312467 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m16:45:12.313551 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m16:45:12.314153 [debug] [MainThread]: On master: COMMIT
+[0m16:45:12.314711 [debug] [MainThread]: Using duckdb connection "master"
+[0m16:45:12.315268 [debug] [MainThread]: On master: COMMIT
+[0m16:45:12.316390 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m16:45:12.317613 [debug] [MainThread]: On master: Close
+[0m16:45:12.318774 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m16:45:12.320176 [debug] [MainThread]: Connection 'create_udemy_stepik_main' was properly closed.
+[0m16:45:12.321011 [debug] [MainThread]: Connection 'list_udemy_stepik_main' was properly closed.
+[0m16:45:12.321850 [debug] [MainThread]: Connection 'seed.udemy_stepik_courses.udemy_courses_data' was properly closed.
+[0m16:45:12.324794 [info ] [MainThread]: 
+[0m16:45:12.325909 [info ] [MainThread]: Finished running 2 seeds in 0 hours 0 minutes and 1.38 seconds (1.38s).
+[0m16:45:12.328614 [debug] [MainThread]: Command end result
+[0m16:45:12.401475 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\udemy_courses\courses\target\manifest.json
+[0m16:45:12.407207 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\udemy_courses\courses\target\semantic_manifest.json
+[0m16:45:12.419795 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\udemy_courses\courses\target\run_results.json
+[0m16:45:12.420441 [info ] [MainThread]: 
+[0m16:45:12.421532 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m16:45:12.422595 [info ] [MainThread]: 
+[0m16:45:12.423800 [error] [MainThread]: [31mFailure in seed udemy_courses_data (seeds\udemy_courses_data.csv)[0m
+[0m16:45:12.425073 [error] [MainThread]:   Runtime Error in seed udemy_courses_data (seeds\udemy_courses_data.csv)
+  Conversion Error: CSV Error on Line: 2
+  Original Line: datascience/,Data Science A-Z: Hands-On Exercises & ChatGPT Prize [2025],"Learn Data Science step by step through real Analytics examples. Data Mining, Modeling, Tableau Visualization and more!",Все уровни,TRUE,223 757 студента,10890,"4,6",34751,udemy,Обработка и анализ данных
+  Error when converting column "rating". Could not convert string "4,6" to 'INTEGER'
+  
+  Column rating is being converted as type INTEGER
+  This type was either manually set or derived from an existing table. Select a different type to correctly parse this column.
+  * Check whether the null string value is set correctly (e.g., nullstr = 'N/A')
+  
+    file = C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv
+    delimiter = , (Set By User)
+    quote = " (Auto-Detected)
+    escape = " (Auto-Detected)
+    new_line = \r\n (Auto-Detected)
+    header = true (Set By User)
+    skip_rows = 0 (Auto-Detected)
+    comment = (empty) (Auto-Detected)
+    strict_mode = true (Auto-Detected)
+    date_format =  (Auto-Detected)
+    timestamp_format =  (Auto-Detected)
+    null_padding = 0
+    sample_size = 20480
+    ignore_errors = false
+    all_varchar = 0
+  The Column types set by the user do not match the ones found by the sniffer. 
+  Column at position: 6 Set type: INTEGER Sniffed type: BIGINT
+  Column at position: 7 Set type: INTEGER Sniffed type: VARCHAR
+  Column at position: 8 Set type: INTEGER Sniffed type: BIGINT
+  
+  
+[0m16:45:12.433999 [info ] [MainThread]: 
+[0m16:45:12.435066 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=2
+[0m16:45:12.437008 [debug] [MainThread]: Command `dbt seed` failed at 16:45:12.436785 after 6.37 seconds
+[0m16:45:12.437727 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A4632D8CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A4634E1A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001A45B492040>]}
+[0m16:45:12.438592 [debug] [MainThread]: Flushing usage events
+[0m16:45:14.106679 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:00:58.526259 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C8790D2B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C883D4B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C88A5FD90>]}
+
+
+============================== 17:00:58.538569 | 5149a1b3-c833-436e-9f04-4107fe0b1ec6 ==============================
+[0m17:00:58.538569 [info ] [MainThread]: Running with dbt=1.11.2
+[0m17:00:58.540573 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Evans Moseti\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt seed', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\kev\\udemy_courses\\courses\\logs'}
+[0m17:01:00.171159 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '5149a1b3-c833-436e-9f04-4107fe0b1ec6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C87DB5810>]}
+[0m17:01:00.310224 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '5149a1b3-c833-436e-9f04-4107fe0b1ec6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C89D55480>]}
+[0m17:01:00.317323 [info ] [MainThread]: Registered adapter: duckdb=1.10.0
+[0m17:01:00.875168 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m17:01:01.413455 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m17:01:01.414097 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m17:01:01.414604 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m17:01:01.425200 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 2 unused configuration paths:
+- seeds.udemy_courses_data.column_types
+- seeds.stepik_courses_data.column_types
+[0m17:01:01.516990 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '5149a1b3-c833-436e-9f04-4107fe0b1ec6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C89B17A50>]}
+[0m17:01:01.694690 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\udemy_courses\courses\target\manifest.json
+[0m17:01:01.699576 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\udemy_courses\courses\target\semantic_manifest.json
+[0m17:01:01.783067 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '5149a1b3-c833-436e-9f04-4107fe0b1ec6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C89F43020>]}
+[0m17:01:01.783944 [info ] [MainThread]: Found 2 models, 2 seeds, 10 data tests, 472 macros
+[0m17:01:01.784951 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5149a1b3-c833-436e-9f04-4107fe0b1ec6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C89B3BA10>]}
+[0m17:01:01.789218 [info ] [MainThread]: 
+[0m17:01:01.790213 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m17:01:01.791431 [info ] [MainThread]: 
+[0m17:01:01.793121 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m17:01:01.804088 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_udemy_stepik'
+[0m17:01:01.978161 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik"
+[0m17:01:01.979080 [debug] [ThreadPool]: On list_udemy_stepik: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"udemy_stepik"'
+    
+  
+  
+[0m17:01:01.979860 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:01:02.080381 [debug] [ThreadPool]: SQL status: OK in 0.100 seconds
+[0m17:01:02.085982 [debug] [ThreadPool]: On list_udemy_stepik: Close
+[0m17:01:02.088182 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_udemy_stepik, now create_udemy_stepik_main)
+[0m17:01:02.090575 [debug] [ThreadPool]: Creating schema "database: "udemy_stepik"
+schema: "main"
+"
+[0m17:01:02.128979 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m17:01:02.130557 [debug] [ThreadPool]: On create_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "create_udemy_stepik_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='udemy_stepik'
+        and type='sqlite'
+    
+  
+[0m17:01:02.132002 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m17:01:02.135928 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m17:01:02.140026 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m17:01:02.140794 [debug] [ThreadPool]: On create_udemy_stepik_main: BEGIN
+[0m17:01:02.141944 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:01:02.142788 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m17:01:02.143553 [debug] [ThreadPool]: On create_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "create_udemy_stepik_main"} */
+
+    
+    
+        create schema if not exists "udemy_stepik"."main"
+    
+[0m17:01:02.146584 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m17:01:02.148584 [debug] [ThreadPool]: On create_udemy_stepik_main: COMMIT
+[0m17:01:02.149376 [debug] [ThreadPool]: Using duckdb connection "create_udemy_stepik_main"
+[0m17:01:02.150090 [debug] [ThreadPool]: On create_udemy_stepik_main: COMMIT
+[0m17:01:02.151274 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:01:02.152223 [debug] [ThreadPool]: On create_udemy_stepik_main: Close
+[0m17:01:02.155350 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_udemy_stepik_main'
+[0m17:01:02.168952 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik_main"
+[0m17:01:02.170767 [debug] [ThreadPool]: On list_udemy_stepik_main: BEGIN
+[0m17:01:02.172534 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:01:02.173904 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:01:02.174696 [debug] [ThreadPool]: Using duckdb connection "list_udemy_stepik_main"
+[0m17:01:02.175439 [debug] [ThreadPool]: On list_udemy_stepik_main: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "connection_name": "list_udemy_stepik_main"} */
+select
+      'udemy_stepik' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'udemy_stepik'
+  
+[0m17:01:02.223611 [debug] [ThreadPool]: SQL status: OK in 0.047 seconds
+[0m17:01:02.226086 [debug] [ThreadPool]: On list_udemy_stepik_main: ROLLBACK
+[0m17:01:02.230845 [debug] [ThreadPool]: Failed to rollback 'list_udemy_stepik_main'
+[0m17:01:02.231663 [debug] [ThreadPool]: On list_udemy_stepik_main: Close
+[0m17:01:02.233629 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5149a1b3-c833-436e-9f04-4107fe0b1ec6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C8A1C6F70>]}
+[0m17:01:02.234546 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:01:02.235299 [debug] [MainThread]: On master: BEGIN
+[0m17:01:02.235987 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:01:02.237287 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:01:02.238047 [debug] [MainThread]: On master: COMMIT
+[0m17:01:02.238710 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:01:02.239391 [debug] [MainThread]: On master: COMMIT
+[0m17:01:02.240523 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:01:02.241283 [debug] [MainThread]: On master: Close
+[0m17:01:02.253025 [debug] [Thread-1 (]: Began running node seed.udemy_stepik_courses.stepik_courses_data
+[0m17:01:02.254154 [info ] [Thread-1 (]: 1 of 2 START seed file main.stepik_courses_data ................................ [RUN]
+[0m17:01:02.255864 [debug] [Thread-1 (]: Acquiring new duckdb connection 'seed.udemy_stepik_courses.stepik_courses_data'
+[0m17:01:02.256730 [debug] [Thread-1 (]: Began compiling node seed.udemy_stepik_courses.stepik_courses_data
+[0m17:01:02.257966 [debug] [Thread-1 (]: Began executing node seed.udemy_stepik_courses.stepik_courses_data
+[0m17:01:02.615689 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m17:01:02.616422 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: BEGIN
+[0m17:01:02.617027 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m17:01:02.618947 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:01:02.619943 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m17:01:02.620873 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "node_id": "seed.udemy_stepik_courses.stepik_courses_data"} */
+truncate table "udemy_stepik"."main"."stepik_courses_data"
+[0m17:01:02.635337 [debug] [Thread-1 (]: SQL status: OK in 0.013 seconds
+[0m17:01:02.663021 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m17:01:02.663756 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: 
+          COPY "udemy_stepik"."main"."stepik_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\stepik_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m17:01:02.751062 [debug] [Thread-1 (]: SQL status: OK in 0.086 seconds
+[0m17:01:02.765664 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.udemy_stepik_courses.stepik_courses_data"
+[0m17:01:02.792849 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: COMMIT
+[0m17:01:02.793603 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.stepik_courses_data"
+[0m17:01:02.794221 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: COMMIT
+[0m17:01:02.826457 [debug] [Thread-1 (]: SQL status: OK in 0.031 seconds
+[0m17:01:02.830442 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.stepik_courses_data: Close
+[0m17:01:02.836557 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '5149a1b3-c833-436e-9f04-4107fe0b1ec6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C8A1DA210>]}
+[0m17:01:02.838012 [info ] [Thread-1 (]: 1 of 2 OK loaded seed file main.stepik_courses_data ............................ [[32mINSERT 2056[0m in 0.58s]
+[0m17:01:02.840218 [debug] [Thread-1 (]: Finished running node seed.udemy_stepik_courses.stepik_courses_data
+[0m17:01:02.841220 [debug] [Thread-1 (]: Began running node seed.udemy_stepik_courses.udemy_courses_data
+[0m17:01:02.842669 [info ] [Thread-1 (]: 2 of 2 START seed file main.udemy_courses_data ................................. [RUN]
+[0m17:01:02.844447 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.udemy_stepik_courses.stepik_courses_data, now seed.udemy_stepik_courses.udemy_courses_data)
+[0m17:01:02.845947 [debug] [Thread-1 (]: Began compiling node seed.udemy_stepik_courses.udemy_courses_data
+[0m17:01:02.847251 [debug] [Thread-1 (]: Began executing node seed.udemy_stepik_courses.udemy_courses_data
+[0m17:01:03.300747 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m17:01:03.301724 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: BEGIN
+[0m17:01:03.302683 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:01:03.303984 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:03.304865 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m17:01:03.305743 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "udemy_stepik_courses_profile", "target_name": "dev", "node_id": "seed.udemy_stepik_courses.udemy_courses_data"} */
+
+    create table "udemy_stepik"."main"."udemy_courses_data" ("ï»¿index" text,"title" text,"description" text,"difficulty" text,"certificate_available" boolean,"students" integer,"price" integer,"rating" float8,"reviews_count" integer,"source" text,"course" text)
+  
+[0m17:01:03.308237 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:01:03.310399 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m17:01:03.311164 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: 
+          COPY "udemy_stepik"."main"."udemy_courses_data" FROM 'C:\kev\udemy_courses\courses\seeds\udemy_courses_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        ...
+[0m17:01:03.460225 [debug] [Thread-1 (]: SQL status: OK in 0.148 seconds
+[0m17:01:03.461965 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.udemy_stepik_courses.udemy_courses_data"
+[0m17:01:03.478275 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: COMMIT
+[0m17:01:03.479428 [debug] [Thread-1 (]: Using duckdb connection "seed.udemy_stepik_courses.udemy_courses_data"
+[0m17:01:03.480491 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: COMMIT
+[0m17:01:03.506167 [debug] [Thread-1 (]: SQL status: OK in 0.025 seconds
+[0m17:01:03.508297 [debug] [Thread-1 (]: On seed.udemy_stepik_courses.udemy_courses_data: Close
+[0m17:01:03.509856 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '5149a1b3-c833-436e-9f04-4107fe0b1ec6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C8B9B3EE0>]}
+[0m17:01:03.511335 [info ] [Thread-1 (]: 2 of 2 OK loaded seed file main.udemy_courses_data ............................. [[32mINSERT 3443[0m in 0.67s]
+[0m17:01:03.514994 [debug] [Thread-1 (]: Finished running node seed.udemy_stepik_courses.udemy_courses_data
+[0m17:01:03.519734 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:01:03.520596 [debug] [MainThread]: On master: BEGIN
+[0m17:01:03.521406 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m17:01:03.522909 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:01:03.524350 [debug] [MainThread]: On master: COMMIT
+[0m17:01:03.525740 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:01:03.526801 [debug] [MainThread]: On master: COMMIT
+[0m17:01:03.528194 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:01:03.529085 [debug] [MainThread]: On master: Close
+[0m17:01:03.530269 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:01:03.531167 [debug] [MainThread]: Connection 'create_udemy_stepik_main' was properly closed.
+[0m17:01:03.532693 [debug] [MainThread]: Connection 'list_udemy_stepik_main' was properly closed.
+[0m17:01:03.533861 [debug] [MainThread]: Connection 'seed.udemy_stepik_courses.udemy_courses_data' was properly closed.
+[0m17:01:03.534747 [info ] [MainThread]: 
+[0m17:01:03.540606 [info ] [MainThread]: Finished running 2 seeds in 0 hours 0 minutes and 1.74 seconds (1.74s).
+[0m17:01:03.544048 [debug] [MainThread]: Command end result
+[0m17:01:03.609902 [debug] [MainThread]: Wrote artifact WritableManifest to C:\kev\udemy_courses\courses\target\manifest.json
+[0m17:01:03.614045 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\kev\udemy_courses\courses\target\semantic_manifest.json
+[0m17:01:03.626272 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\kev\udemy_courses\courses\target\run_results.json
+[0m17:01:03.627022 [info ] [MainThread]: 
+[0m17:01:03.628100 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m17:01:03.629069 [info ] [MainThread]: 
+[0m17:01:03.630076 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=2
+[0m17:01:03.631773 [debug] [MainThread]: Command `dbt seed` succeeded at 17:01:03.631572 after 5.38 seconds
+[0m17:01:03.633699 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C8BA3BA70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C8B9EFEC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C85656150>]}
+[0m17:01:03.634935 [debug] [MainThread]: Flushing usage events
+[0m17:01:06.275585 [debug] [MainThread]: An error was encountered while trying to flush usage events
